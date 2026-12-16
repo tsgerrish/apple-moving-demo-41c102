@@ -3088,6 +3088,43 @@ button { cursor: pointer; }
 .dcal-in.dcal-in.dcal-in .now .nowmeta:has(.stopNow,.dueToday){margin-left:0;clip-path:none;gap:4px 8px}
 .dcal-in.dcal-in.dcal-in .now .nowmeta:has(.stopNow,.dueToday)>span{padding-left:0}
 .dcal-in.dcal-in.dcal-in .now .nowmeta:has(.stopNow,.dueToday)>span>i{display:none}
+.dcal-in.dcal-in.dcal-in{--near:34px}
+.dcal-in.dcal-in.dcal-in:where(.w1150){--near:44px}
+.dcal-in.dcal-in.dcal-in .withNear :is(.axis,.row){grid-template-columns:var(--left) minmax(0,1fr) calc(6*var(--near))}
+.dcal-in.dcal-in.dcal-in .near{display:grid;grid-template-columns:repeat(6,var(--near));position:sticky;right:0;z-index:2;background:var(--card);border-left:1px solid var(--strong)}
+.dcal-in.dcal-in.dcal-in .axis .near{background:var(--muted)}
+.dcal-in.dcal-in.dcal-in .nearDay{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;padding:0;border-left:1px solid var(--line);border-radius:0}
+.dcal-in.dcal-in.dcal-in .nearDay:first-child{border-left:0}
+.dcal-in.dcal-in.dcal-in button.nearDay{flex-direction:column;gap:0;line-height:1.15;min-height:36px;height:100%;color:var(--fg)}
+.dcal-in.dcal-in.dcal-in button.nearDay small{font-size:10px;font-weight:500;color:var(--dim)}
+.dcal-in.dcal-in.dcal-in button.nearDay b{font-size:13px}
+.dcal-in.dcal-in.dcal-in .nearSurvey{position:absolute;top:5px;right:4px;width:6px;height:6px;border-radius:50%;border:1.5px solid var(--dim)}
+.dcal-in.dcal-in.dcal-in .nearMark{display:flex;align-items:center;justify-content:center;min-width:16px;height:16px;border-radius:5px;background:var(--soft);border:1px solid var(--strong);font-size:11px;font-style:normal;font-weight:600;color:var(--fg)}
+.dcal-in.dcal-in.dcal-in:where(.w1150) .withNear .axis{height:44px}
+.dcal-in.dcal-in.dcal-in:where(.w690) .near{position:static}
+.dcal-in.dcal-in.dcal-in .letGo .hours{height:40px;background:none}
+.dcal-in.dcal-in.dcal-in .letGo .hours:before{display:none}
+.dcal-in.dcal-in.dcal-in .week:has(.weekday){position:relative}
+.dcal-in.dcal-in.dcal-in .weekOpen{font-size:13px;min-height:24px;align-items:center}
+.dcal-in.dcal-in.dcal-in .weekSurvey{display:flex;align-items:center;gap:7px;width:100%;min-height:44px;text-align:left;font-size:13px;padding:6px 8px;border:1px dashed var(--strong);border-radius:var(--md);overflow-wrap:anywhere}
+.dcal-in.dcal-in.dcal-in .weekSurvey svg{flex:none}
+.dcal-in.dcal-in.dcal-in:where(.w690) .weekhead{z-index:1}
+.dcal-in.dcal-in.dcal-in:where(.w690) .density6{min-height:44px}
+.dcal-in.dcal-in.dcal-in .whyCrew{color:var(--fg);font-weight:560}
+.dcal-in.dcal-in.dcal-in .teamWait small{display:block;margin-top:2px;color:inherit}
+.dcal-in.dcal-in.dcal-in:where(.w1150) .mainhead :is(.find,.icon,.branchbutton){min-height:44px}
+.dcal-in.dcal-in.dcal-in:where(.w1150) .mainhead .icon{width:44px}
+/* Fingers need 44 px. The narrow layouts always get it; wider ones only on a touch screen, so a mouse keeps Apple's tighter desktop. */
+.dcal-in.dcal-in.dcal-in:where(.w690) .wkname,.dcal-in.dcal-in.dcal-in:where(.w690) .weekhead,.dcal-in.dcal-in.dcal-in:where(.w690) .sortbtn,.dcal-in.dcal-in.dcal-in:where(.w690) .boardDateJump,.dcal-in.dcal-in.dcal-in:where(.w690) .surveyLink,.dcal-in.dcal-in.dcal-in:where(.w690) .surveyBtn,.dcal-in.dcal-in.dcal-in:where(.w690) .linkname,.dcal-in.dcal-in.dcal-in:where(.w690) .outline,.dcal-in.dcal-in.dcal-in:where(.w690) .icon,.dcal-in.dcal-in.dcal-in:where(.w690) .find,.dcal-in.dcal-in.dcal-in:where(.w690) .seg button,.dcal-in.dcal-in.dcal-in:where(.w690) .tabs button,.dcal-in.dcal-in.dcal-in:where(.w690) .tab,.dcal-in.dcal-in.dcal-in:where(.w690) .plainfilter,.dcal-in.dcal-in.dcal-in:where(.w690) .datebutton,.dcal-in.dcal-in.dcal-in:where(.w690) .textlink,.dcal-in.dcal-in.dcal-in:where(.w690) .workrow{min-height:44px}
+.dcal-in.dcal-in.dcal-in:where(.w690) .boardCell>button,.dcal-in.dcal-in.dcal-in:where(.w690) .gridlink,.dcal-in.dcal-in.dcal-in:where(.w690) .cellchange,.dcal-in.dcal-in.dcal-in:where(.w690) .gridaction{min-height:44px;line-height:42px;padding-block:0}
+@media (pointer:coarse){
+.dcal-in.dcal-in.dcal-in:where(.w1150) .wkname,.dcal-in.dcal-in.dcal-in:where(.w1150) .weekhead,.dcal-in.dcal-in.dcal-in:where(.w1150) .sortbtn,.dcal-in.dcal-in.dcal-in:where(.w1150) .boardDateJump,.dcal-in.dcal-in.dcal-in:where(.w1150) .surveyLink,.dcal-in.dcal-in.dcal-in:where(.w1150) .surveyBtn,.dcal-in.dcal-in.dcal-in:where(.w1150) .linkname,.dcal-in.dcal-in.dcal-in:where(.w1150) .outline,.dcal-in.dcal-in.dcal-in:where(.w1150) .icon,.dcal-in.dcal-in.dcal-in:where(.w1150) .find,.dcal-in.dcal-in.dcal-in:where(.w1150) .seg button,.dcal-in.dcal-in.dcal-in:where(.w1150) .tabs button,.dcal-in.dcal-in.dcal-in:where(.w1150) .tab,.dcal-in.dcal-in.dcal-in:where(.w1150) .plainfilter,.dcal-in.dcal-in.dcal-in:where(.w1150) .datebutton,.dcal-in.dcal-in.dcal-in:where(.w1150) .textlink,.dcal-in.dcal-in.dcal-in:where(.w1150) .workrow{min-height:44px}
+.dcal-in.dcal-in.dcal-in:where(.w1150) .boardCell>button,.dcal-in.dcal-in.dcal-in:where(.w1150) .gridlink,.dcal-in.dcal-in.dcal-in:where(.w1150) .cellchange,.dcal-in.dcal-in.dcal-in:where(.w1150) .gridaction{min-height:44px;line-height:42px;padding-block:0}
+}
+.drawer-panel:has(.dcal-in.w690) :is(#drawer-back,#drawer-close){min-height:44px;min-width:44px}
+@media (pointer:coarse){.drawer-panel:has(.dcal-in) :is(#drawer-back,#drawer-close){min-height:44px;min-width:44px}}
+@media (pointer:coarse){.dcal-in.dcal-in.dcal-in:where(.w1150) .gridhead .seg.seg button,.dcal-in.dcal-in.dcal-in:where(.w1150) .boardHeading.boardHeading .sortbtn,.dcal-in.dcal-in.dcal-in:where(.w1150) .boardHeading .sortbtn.sortbtn,.dcal-in.dcal-in.dcal-in:where(.w1150) .gridhead .formats.formats button,.dcal-in.dcal-in.dcal-in:where(.w1150) .calendar .gridhead .seg button{min-height:44px}}
+@media (pointer:coarse){.dcal-in.dcal-in.dcal-in:where(.w1150) .boardDayCount.boardDayCount,.dcal-in.dcal-in.dcal-in:where(.w1150) .boardMonthMove.boardMonthMove,.dcal-in.dcal-in.dcal-in:where(.w1150) .boardMonthMore.boardMonthMore{min-height:44px}}
 
 
 /* ===== Calm page pieces shared by every page ===== */
@@ -8151,7 +8188,7 @@ const findCrew=(city,name)=>crews.findIndex(c=>!c.built&&c.home===city&&c[0]===n
 const findTruck=(city,label)=>{const here=trucks.findIndex(t=>t.home===city&&t[0]===label);return here>=0?here:trucks.findIndex(t=>t[0]===label)}
 function addCrew(city,name,roster){
  crews.push(Object.assign([name,roster.length,...roster],{home:city}))
- leadNames.add(roster[0]);driverNames.add(roster[0]);if(roster.length>2)driverNames.add(roster[1])
+ leadNames.add(roster[0]);driverNames.add(roster[0]);if(roster.length>1)driverNames.add(roster[1])
  roster.forEach(n=>takenNames.add(n))
  return crews.length-1
 }
@@ -8423,7 +8460,7 @@ function page(){
  needDays(0,6)
  if(view==='Month'||tab==='Schedule')needDays(week(first(date)),week(first(date))+41)
  else if(view==='Week')needDays(week(date),week(date)+6)
- else needDays(date,date+6)
+ else needDays(date-3,date+6)
  const body=noData()?stateView():tab==='Schedule'?sched():tab==='Dashboard'?dash():dates()+(view==='Day'&&seat.dispatch?work():!seat.dispatch?readSummary():'')+selectedLayout()
  const stale=mode==='stale'?`<div class="notice flex spread">${ic('circle-alert')}<span class="grow">Last updated at 10:05 AM. Refresh before assigning anyone.</span>${btn('normal','Refresh','outline')}</div>`:''
  const bar=!noData()&&seat.dispatch&&small()&&(tab==='Dashboard'||tab==='Calendar'&&view==='Day')
@@ -8438,6 +8475,9 @@ function afterPage(){
   const box=scrollBox(),inner=app.querySelector('.scroller')
   if(box)box.scrollTop=saved.top
   if(inner){inner.scrollLeft=saved.x;inner.scrollTop=saved.y}
+ }else if(small()&&view==='Week'){
+  const inner=app.querySelector('.scroller:has(.week)'),col=inner?.querySelector('[data-weekday="'+date+'"]') // start on the day in view
+  if(col)inner.scrollLeft+=Math.round(col.getBoundingClientRect().left-inner.getBoundingClientRect().left)
  }
  if(mode==='stale'&&seat.dispatch)document.querySelectorAll('.dcal-in [data-act^="work:"]').forEach(el=>el.disabled=true)
  boardSetup()
@@ -8522,18 +8562,23 @@ function closeOut(id){pull();const m=recs.get(id);if(!m)return;if(state.nav!=='d
 function quickAssign(id){
  pull();const m=recs.get(id);if(!m)return
  if(!fleetEditable(m,'crew'))return detail(m)
- const rig=trucksOf(m).slice()
+ const rig=trucksOf(m).slice(),had=rig.length
  for(const o of choices(m,'truck'))if(rig.length<requiredTrucks(m)&&!o.why&&!rig.includes(o.i))rig.push(o.i)
+ if(m.teamDraft&&!had)return rig.length?bookDraft(m,rig):startPeople(m,m.crew)
  const patch=fleetRosterPatch(rig),plan={...m,...patch}
  if(m.crew==null||fleetProblem(plan)){
-  const ok=choices(plan,'crew').filter(o=>!o.why)
+  const ideas=crewIdeas(plan),ok=ideas.length?ideas:choices(plan,'crew').filter(o=>!o.why)
   if(ok.length){patch.crew=ok[0].i;patch.driverNames=null}
   else{
    const names=[],powered=fleetPowered(rig)
    for(const c of crews.filter(c=>!c.built&&c.home===m.branch))for(const n of c.slice(2))if(!personWhy(plan,n)&&!fleetDriverIssue(n,plan))names.push(n)
-   const boss=names.find(eligibleLead),drive=names.filter(n=>canDrive(n)).slice(0,Math.max(1,powered))
+   const boss=names.find(eligibleLead),drive=names.filter(n=>n!==boss&&canDrive(n)).slice(0,Math.max(1,powered))
    const team=[...new Set([boss,...drive,...names])].slice(0,m.count)
    if(!boss||team.length<m.count||drive.length<powered){receipt='';return pick(m,'crew',undefined,'<div class="notice">Not enough people are free for these hours.</div>')}
+   if(!rig.length&&requiredTrucks(m)){ // a handpicked team waits beside the booking until it has a truck
+    m.teamDraft={id:m.id,people:team,origin:null,lead:boss,drivers:drive,trucks:[],find:'',everyone:false,manualDrivers:false,base:planMark(m),dirty:true}
+    return startPeople(m,null)
+   }
    crews.push(Object.assign([teamName(m),team.length,...team],{home:m.branch,origin:null,built:true,drivers:drive}))
    patch.crew=crews.length-1;patch.driverNames=drive
   }
@@ -8580,7 +8625,7 @@ function resetDay(){
  jobs.length=0;dayIndex=null;recs.clear();crews.length=permanentCrews;history6=[];eventLog=[];configWindows={};surveys.forEach(s=>delete s.reviewed)
  opsTripPolicy='approve';opsTrips=new Map();tripsBuilt=false;draft=null;boardQuery='';filter=false;mode='normal'
  failNext=unknownNext=failRetry6=failTrip6=false
- seats.forEach((s,i)=>Object.assign(s,seatDefaults[i]));applySeat(seats[0]);date=0;view='Day';tab='Calendar';lane='truck';phoneList=true
+ seats.forEach((s,i)=>Object.assign(s,seatDefaults[i]));applySeat(seats[0]);date=0;view='Day';tab='Calendar';lane='truck';phoneLists={Day:true,Week:true};nearby=false
  pull()
 }
 
@@ -8755,7 +8800,7 @@ const byId=id=>recs.get(id)
 const issues=d=>on(d).filter(need).sort((x,y)=>priority6(x)-priority6(y)||x.start-y.start)
 const disabled=()=>['stale','denied','loading','error','empty'].includes(mode)
 const noData=()=>['denied','loading','error','empty'].includes(mode)
-let jobs=[], phoneList=true
+let jobs=[], phoneLists={Day:true,Week:true}, nearby=false
 let seat=seats[0],formats={Day:'Horizontal',Week:'Vertical'},order='Time',desc=false,fields=['Time','Customer','Branch','Arrival','Compliance','Truck','Crew','Lead','Movers','Status','Booked','Margin'],draft=null
 const moneyAllowed=()=>seat.money&&seat.prices
 const allScope=()=>branch==='All locations'||branch==='My branches'
@@ -8791,7 +8836,7 @@ function branchMenu(){
  menu.style.top=(r.bottom-box.top+6)+'px'
  menu.style.right=Math.max(isPhone()?8:0,Math.min(box.width-348,box.right-r.right))+'px'
  menu.style.maxHeight='min(530px,'+Math.max(190,edge-r.bottom-22)+'px)'
- menu.innerHTML=`<div class="lochead flex spread"><h4>Branches</h4><small>${seat.where.length} available</small></div><label class="locinput">${ic('search')}<input type="search" id="branchQuery" placeholder="Find a branch" aria-label="Find a branch"></label><div class="locations"></div>`
+ menu.innerHTML=`<div class="lochead flex spread"><h4>Branches</h4><small>Moves on ${dayShort(date)}</small></div><label class="locinput">${ic('search')}<input type="search" id="branchQuery" placeholder="Find a branch" aria-label="Find a branch"></label><div class="locations"></div>`
  app.append(menu);trigger.setAttribute('aria-expanded','true')
  const input=$('#branchQuery')
  function list(){
@@ -8931,7 +8976,7 @@ function phoneAction(){
  const m=issues(date)[0]
  return `<div class="phonefoot">${m?btn('work:'+m.id,action(m)+' · '+shortName(m.name),'primary'):''}${btn('tools','More','outline')}</div>`
 }
-function layoutName(){return small()&&phoneList&&view==='Day'?'List':formats[view]}
+function layoutName(){return small()&&phoneLists[view]?'List':formats[view]}
 function layoutControl(){
  let f=layoutName()
  if(small())return btn('chooseLayout','View · '+f+ic('chevron-down',15),'choose7','Choose layout · '+f)
@@ -8942,11 +8987,12 @@ function topOfGrid(){
  const items=gridData(),count=uniq6(listDays().flatMap(d=>on(d))).filter(need).length
  const current=layoutName(),table=current==='Grid'
  const resources=(current==='Horizontal'||(current==='Vertical'&&view==='Day'))
- const total=totalPrice(items)
+ const detail=view==='Week'&&!table&&current!=='List'?'<label class="density6">Detail<input id="density6" type="range" min="0" max="4" value="'+density+'"></label>':''
+ const period=listDays(),total=bookedIn(items,period[0],period.at(-1))
  return `<div class="gridhead flex spread">
- <div class="flex overview">${resources?group(['Trucks','Crews'],lane==='truck'?'Trucks':'Crews','group','Group by'):''}<span class="small">${plural(items.length,'move')}${items.some(j=>j.delivered)&&total?' · '+items.filter(j=>!j.delivered).length+' active':''}${total?' · <b>'+total+'</b>':''}</span></div>
+ <div class="flex overview">${resources?group(['Trucks','Crews'],lane==='truck'?'Trucks':'Crews','group','Group by'):''}<span class="small">${plural(items.length,'move')}${items.some(j=>j.delivered)&&total?' · '+items.filter(j=>!j.delivered).length+' active':''}${total?' · <b>'+total+'</b>':''}</span>${small()&&current==='Vertical'?detail:''}</div>
  <div class="flex gridtools">${btn('filter',ic('list-filter',16)+(filter?'Show all':'Needs attention')+(count?tag(count):''),'plainfilter','','aria-pressed="'+filter+'"')}
- ${table?btn('boardFields',ic('settings-2',15)+'Columns','outline compact'):view==='Day'&&resources?btn('hours',full?'Fit day':'24 hours','outline compact wide'):''}${view==='Week'&&!table&&!small()?'<label class="density6">Detail<input id="density6" type="range" min="0" max="4" value="'+density+'"></label>':''}${layoutControl()}</div></div>`
+ ${table?btn('boardFields',ic('settings-2',15)+'Columns','outline compact'):view==='Day'&&resources?btn('hours',full?'Fit day':'24 hours','outline compact wide'):''}${small()?'':detail}${layoutControl()}</div></div>`
 }
 function verticalDay(){
  const data=gridData(),outer=dayJobs(date).filter(m=>!local(m)&&onDay(m,date)&&m[lane]!==null&&!(m.synth&&allScope())),other=lane==='truck'?'crew':'truck'
@@ -8957,7 +9003,7 @@ function verticalDay(){
  const card=m=>`<div class="vtext"><small>${span(m)}</small><b>${who(m)}${extraDay(m,date)}</b><small class="arrText">${m.delivered?"Delivered":aRow(m)}</small><small>${res(other,m[other])}</small>${allScope()?'<small>'+m.branch+'</small>':''}${shortNeed(m)?'<strong>'+shortNeed(m)+'</strong>':m.road?'<small>Under way</small>':''}${showPrice?'<small>'+displayPrice(m)+'</small>':''}</div>`
  return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}${!data.length?empty(filter?'No moves need attention':'No moves on '+dateShort(date)):`<div class="scroller vertScroll" tabindex="0" aria-label="Vertical timeline">
  <div class="vtracks" data-start="${start}" data-end="${end}" style="--track:${height}px;--tall:${(end-start)*height}px">
- <section class="uncol"><div class="vheading"><b>No ${lane}</b>${tag(no.length)}</div><div class="unbody">${no.map(m=>btn('detail:'+m.id,card(m),'vjob attention')).join('')||'<small>None</small>'}</div>${lane==="truck"?onSiteList(data):""}</section>
+ <section class="uncol" data-release data-lane="null"><div class="vheading"><b>${lane==='truck'?'Unassigned':'No crew'}</b>${tag(no.length)}</div><div class="unbody">${no.map(m=>btn('detail:'+m.id,card(m),'vjob attention')).join('')||'<small>None</small>'}</div>${lane==="truck"?onSiteList(data):""}</section>
  <section class="clockcol"><div class="vheading">${officeClock()}</div>${range(end-start).map(t=>'<small>'+clock(start+t,true)+'</small>').join('')}</section>
  ${columns.map(i=>{
  const held=filter?[]:sharedPeople(i);const assigned=(filter?data:data.concat(outer)).filter(m=>isAssigned(m,lane,i)).concat(held)
@@ -8972,7 +9018,7 @@ function verticalDay(){
 function horizontalWeek(){
  const list=gridData(),d0=week(date)
  const row=i=>`<div class="wkrow"><div>${i===null?'No '+lane:btn('resource:'+lane+':'+i,symbol(lane)+res(lane,i),'wkname')}</div>${range(7).map(n=>`<div data-weekday="${n+d0}" data-lane="${i}">${list.filter(j=>onDay(j,n+d0)&&isAssigned(j,lane,i)).map(m=>btn('detail:'+m.id,`<small>${clock(m.start)}${extraDay(m,n+d0)}</small><b>${who(m)}</b><small class="arrText">${aRow(m)}</small><small>${shortNeed(m)||res(lane==='truck'?'crew':'truck',m[lane==='truck'?'crew':'truck'])}</small>${showPrice?'<small>'+displayPrice(m)+'</small>':''}`,'weekitem '+(need(m)?'attention':''),'',dragSource(m,n+d0))).join('')}</div>`).join('')}</div>`
- return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}${!list.length?empty(filter?'No moves need attention':'No moves this week'):`<div class="scroller"><div class="wkboard"><div class="wkrow wklabels"><div>${lane==='truck'?'Trucks':'Crews'}</div>${range(7).map(n=>`<div>${btn('day:'+(d0+n),dayShort(d0+n),'wkname')}<small>${totalPrice(list.filter(m=>onDay(m,d0+n)))}</small></div>`).join('')}</div>${[null,...new Set(list.flatMap(j=>lane==='truck'?trucksOf(j):[j.crew]).filter(x=>x!==null).sort((a,b)=>a-b))].filter(i=>list.some(j=>isAssigned(j,lane,i))).map(row).join('')}</div></div>${lane==='truck'?onSiteList(list):''}`}</section>`
+ return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}${!list.length?empty(filter?'No moves need attention':'No moves this week'):`<div class="scroller"><div class="wkboard"><div class="wkrow wklabels"><div>${lane==='truck'?'Trucks':'Crews'}</div>${range(7).map(n=>`<div>${btn('day:'+(d0+n),dayShort(d0+n),'wkname')}<small>${bookedIn(list.filter(m=>onDay(m,d0+n)),d0+n)}</small></div>`).join('')}</div>${[null,...new Set(list.flatMap(j=>lane==='truck'?trucksOf(j):[j.crew]).filter(x=>x!==null).sort((a,b)=>a-b))].filter(i=>list.some(j=>isAssigned(j,lane,i))).map(row).join('')}</div></div>${lane==='truck'?onSiteList(list):''}`}</section>`
 }
 function selectedLayout(){
  if(view==='Month')return monthBoard()
@@ -8983,24 +9029,47 @@ function selectedLayout(){
 function readSummary(){
  return `<div class="readline flex spread"><span>${ic('shield-check')} ${seat.name} · View only</span><span>${plural(gridData().filter(need).length,'move')} ${gridData().filter(need).length===1?'needs':'need'} attention</span></div>`
 }
+/* Six days around the one in view: three back and three ahead, never before today. */
+const nearDays=()=>{const from=date>0?Math.max(0,date-3):date;return range(7).map(i=>from+i).filter(d=>d!==date)}
+/* How many bookings each truck or crew has on one nearby day, so a busy day shows before the drop. */
+function nearLoad(d){
+ const load=new Map(),add=i=>load.set(i,(load.get(i)||0)+1)
+ for(const m of dayJobs(d)){
+  if(!fleetHolds(m)||m.synth&&allScope())continue
+  if(lane==='truck'){for(const t of trucksOf(m))add(t)}else if(m.crew!==null){add(m.crew);if(crews[m.crew].built)crews.forEach((c,i)=>{if(!c.built&&i!==m.crew&&overlapsRoster(m,'crew',i))add(i)})}
+ }
+ return {d,load,open:on(d).filter(lacksLane).length}
+}
+const nearHead=d=>{
+ const moves=on(d).length,visits=matchingSurveys([d]).length
+ return btn('near:'+d,'<small>'+weekday(d)+'</small><b>'+num(d)+'</b>'+(visits?'<i class="nearSurvey"></i>':''),'nearDay','Open '+fmt(d)+' · '+plural(moves,'move')+(visits?' · '+plural(visits,'survey'):''),'data-near="'+d+'"')
+}
+const nearCells=(loads,i,firstOpen)=>'<div class="near">'+loads.map(({d,load,open})=>{
+ const n=i===null?firstOpen?open:0:load.get(i)||0
+ return '<span class="nearDay" data-near="'+d+'" title="'+dayShort(d)+' · '+(n?plural(n,'move')+(i===null?' with no '+lane:''):i===null?'Drop to move the date':'Free')+'">'+(n?'<i class="nearMark">'+(n>1?n:'')+'</i>':'')+'</span>'
+}).join('')+'</div>'
+const canRelease=m=>canTime(m)&&m.day>=0&&(m.crew!==null||trucksOf(m).length>0)
 function timeline(){
  const all=on(date), data=all.filter(m=>!filter||need(m)),op=lane==='truck'?'crew':'truck'
  const external=dayJobs(date).filter(m=>!local(m)&&onDay(m,date)&&m[lane]!==null&&!(m.synth&&allScope()))
  const start=full?0:Math.min(6,...all.map(m=>Math.floor(m.start))),end=full?24:Math.max(19,...all.map(m=>Math.ceil(m.end)))
  const width=end-start, pct=n=>100*(n-start)/width
  if(layoutName()==="List")return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}<div class="agenda">${data.map(m=>btn('detail:'+m.id,`<span class="at">${clock(m.start)}${allScope()?'<small>'+zoneOf(m)+'</small>':''}</span><span class="grow"><b>${who(m)}${extraDay(m,date)}</b><small class="arrText">${allScope()?m.branch+' · ':''}${m.delivered?'Delivered · '+(m.closed?'Closed':'Close-out pending'):m.road?stepLabel(m)+' · '+aRow(m):aRow(m)}</small><small>${truckTitle(m)} · ${res('crew',m.crew)}${showPrice?' · '+displayPrice(m):''}</small>${!m.delivered&&shortNeed(m)?'<small class="needarrival">'+shortNeed(m)+'</small>':''}</span>${ic('chevron-right',15)}`,'agendaItem '+(need(m)?'owed':''))).join('')||empty(narrowed()?'No matching moves':filter?'Nothing needs attention':'No moves on '+dateShort(date),seat.dispatch?'':otherDays())}</div></section>`
- const row=(i,list)=>`<div class="row"><div class="rowname">${i===-1?'<span class="needtext">On-site</span>':i===null?`<span class="needtext">${symbol(lane)}No ${lane}</span>`:btn('resource:'+lane+':'+i,`<span>${symbol(lane)}${res(lane,i)}</span><small>${lane==='truck'?trucks[i][1]+' ft':plural(crews[i][1],'mover')}</small>`,'labelbtn')}</div><div class="hours" data-lane="${i}">
+ const loads=nearby?nearDays().map(nearLoad):null
+ let openShown=false
+ const row=(i,list,target=false)=>{const firstOpen=i===null&&!openShown;if(i===null)openShown=true;return `<div class="row${target?' letGo':''}"><div class="rowname">${i===-1?'<span class="needtext">On-site</span>':i===null?`<span class="needtext">${symbol(lane)}${lane==='truck'&&list.every(m=>m.crew===null)?'Unassigned':'No '+lane}</span>`:btn('resource:'+lane+':'+i,`<span>${symbol(lane)}${res(lane,i)}</span><small>${lane==='truck'?trucks[i][1]+' ft':plural(crews[i][1],'mover')}</small>`,'labelbtn')}</div><div class="hours" data-lane="${i}">
  ${list.map(m=>{
  if(!local(m)||m.held)return `<div class="booking outsidebooking" style="left:calc(${pct(m.start)}% + 2px);width:calc(${100*(m.end-m.start)/width}% - 4px)"><b>${m.held?'People assigned':locLabel(m)+' booking'}</b><small>${span(m)}</small></div>`
  let warning=held(m)?(m.readError?'Record unavailable':clearance(m)==='Blocked'?'Compliance hold':'Compliance review'):shortNeed(m)
 return btn('detail:'+m.id,`<div class="flex"><b>${who(m)}${extraDay(m,date)}</b>${warning?'<strong>'+warning+'</strong>':m.road?'<strong>'+ic('navigation',12)+' Under way</strong>':''}</div><small class="bookingMeta">${m.delivered?"Delivered":aRow(m)}${showPrice?' · '+displayPrice(m):''}${m[op]!==null?' · '+res(op,m[op]):''}</small>`,'booking '+(warning?'attention':m.road?'moving':'')+(selected===m.id?' dpicked':''),[who(m),'Crew hours '+span(m),aRow(m),aFinish(m),'Compliance '+clearance(m),truckTitle(m),res('crew',m.crew),warning,m.road?'Under way':'',showPrice?displayPrice(m):''].filter(Boolean).join(' · '),`data-id="${m.id}" style="left:calc(${pct(m.start)}% + 2px);width:calc(${100*(m.end-m.start)/width}% - 4px)" draggable="${canTime(m)}"`)
  }).join('')}
- ${!list.length?'<span class="free">'+(outToday(lane,i,date)?truckNote(i):'Free all day')+'</span>':''}</div></div>`
+ ${target?'<span class="free">Drop a move here to release its '+(lane==='truck'?'crew and trucks':'crew')+'</span>':!list.length?'<span class="free">'+(outToday(lane,i,date)?truckNote(i):'Free all day')+'</span>':''}</div>${loads?nearCells(loads,i,firstOpen):''}</div>`}
  const loose=data.filter(j=>lacksLane(j))
  const folded=loose.length>3&&!filter
- const body=loose.slice(0,folded?2:loose.length).map(j=>row(null,[j])).join('')+(folded?`<div class="foldrow">${btn('loose',ic('panel-right-open')+'See '+(loose.length-2)+' more without a '+lane,'textlink')}</div>`:'')+(lane==='truck'?data.filter(m=>!requiredTrucks(m)).map(m=>row(-1,[m])).join(''):'')+laneRows(data,external).rows.map(i=>{const list=(filter?data:data.concat(external)).filter(j=>isAssigned(j,lane,i));return row(i,filter?list:list.concat(sharedPeople(i)))}).join('')+(laneRows(data,external).more?`<div class="foldrow">${btn('free',freeLabel(laneRows(data,external).more),'textlink')}</div>`:'')
- return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}${data.length||!filter&&!narrowed()&&!allScope()?`<div class="scroller" tabindex="0" aria-label="${lane} timeline, ${officeClock()}"><div class="timeline ${date!==0||allScope()?'hideNow':''}" data-start="${start}" data-end="${end}" style="--hours:${width};--now:${pct(nowIn(zoneForBranch(branch)))}%;--min:${width*75+155}px">
- <div class="axis"><div class="rowname">Crew hours · ${officeClock()}</div><div class="hourlabels">${range(width).map(n=>`<span>${clock(n+start,true)}</span>`).join('')}${date===0&&!allScope()?'<div class="nowline"><b>'+clock(nowIn(zoneForBranch(branch))).replace(/ .*/,'')+'</b></div>':''}</div></div>${body}</div></div>`:empty(narrowed()?'No matching moves':filter?'Nothing needs attention':'No moves on '+dateShort(date),!narrowed()&&filter?'No dispatch tasks for this date.':seat.dispatch?'':otherDays()) }</section>`
+ const letGo=!small()&&!filter&&!narrowed()&&data.some(canRelease)&&!loose.some(m=>lane==='crew'||m.crew===null)
+ const body=(letGo?row(null,[],true):'')+loose.slice(0,folded?2:loose.length).map(j=>row(null,[j])).join('')+(folded?`<div class="foldrow">${btn('loose',ic('panel-right-open')+'See '+(loose.length-2)+' more without a '+lane,'textlink')}</div>`:'')+(lane==='truck'?data.filter(m=>!requiredTrucks(m)).map(m=>row(-1,[m])).join(''):'')+laneRows(data,external).rows.map(i=>{const list=(filter?data:data.concat(external)).filter(j=>isAssigned(j,lane,i));return row(i,filter?list:list.concat(sharedPeople(i)))}).join('')+(laneRows(data,external).more?`<div class="foldrow">${btn('free',freeLabel(laneRows(data,external).more),'textlink')}</div>`:'')
+ return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}${data.length||!filter&&!narrowed()&&!allScope()?`<div class="scroller" tabindex="0" aria-label="${lane} timeline, ${officeClock()}"><div class="timeline ${date!==0||allScope()?'hideNow':''}${loads?' withNear':''}" data-start="${start}" data-end="${end}" style="--hours:${width};--now:${pct(nowIn(zoneForBranch(branch)))}%;--min:${loads?`calc(${width*58+155}px + 6*var(--near))`:width*75+155+'px'}">
+ <div class="axis"><div class="rowname">Crew hours · ${officeClock()}</div><div class="hourlabels">${range(width).map(n=>`<span>${clock(n+start,true)}</span>`).join('')}${date===0&&!allScope()?'<div class="nowline"><b>'+clock(nowIn(zoneForBranch(branch))).replace(/ .*/,'')+'</b></div>':''}</div>${loads?'<div class="near">'+loads.map(x=>nearHead(x.d)).join('')+'</div>':''}</div>${body}</div></div>`:empty(narrowed()?'No matching moves':filter?'Nothing needs attention':'No moves on '+dateShort(date),!narrowed()&&filter?'No dispatch tasks for this date.':seat.dispatch?'':otherDays()) }</section>`
 }
 /* Rows for the day view: trucks or crews with work first, then a few free ones, then a count of the rest. */
 const sharedPeople=i=>lane==='crew'&&!crews[i].built?dayJobs(date).filter(j=>onDay(j,date)&&j.crew!==i&&overlapsRoster(j,lane,i)&&!(j.synth&&allScope())).map(j=>({...j,held:true})):[]
@@ -9018,14 +9087,17 @@ const otherDays=()=>{
  return next?btn('day:'+next.day,'Next move · '+dayShort(next.day)+ic('chevron-right',14),'textlink'):''
 }
 function weekBoard(){
- if(small())return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}${range(7).map(i=>{
+ if(layoutName()==='List')return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}${range(7).map(i=>{
  const d=week(date)+i,items=on(d).filter(m=>!filter||need(m)),n=issues(d).length
- return btn('day:'+d,`<div class="grow"><b>${dayShort(d)} ${d===0?' · Today':''}</b><small>${plural(items.length,'move')}${showPrice?' · '+totalPrice(items):''}</small></div>${n?tag(n+' open',d===0?'warn':''):''}${ic('chevron-right')}`,'agendaItem')
+ return btn('day:'+d,`<div class="grow"><b>${dayShort(d)} ${d===0?' · Today':''}</b><small>${plural(items.length,'move')}${bookedIn(items,d)?' · '+bookedIn(items,d):''}</small></div>${n?tag(n+' open',d===0?'warn':''):''}${ic('chevron-right')}`,'agendaItem')
  }).join('')}</section>`
- return `<section class="calendar">${topOfGrid()}${surveyList(listDays())}<div class="scroller" tabindex="0" aria-label="Week"><div class="week">${range(7).map(i=>{
- const d=week(date)+i,a=on(d).filter(m=>!filter||need(m)).sort((x,y)=>Number(!!need(y))-Number(!!need(x))),left=a.filter(need).length
- return `<div class="weekday" data-weekday="${d}">${btn('day:'+d,`<div class="flex">${days[D(d).getUTCDay()]} <b>${num(d)}</b>${d===0?tag('Today'):''}</div><small>${plural(a.length,'move')}${left?' · '+left+' open':''}</small>${showPrice?'<small>'+totalPrice(a)+'</small>':''}`,'weekhead',fmt(d))}
- <div class="col">${a.slice(0,weekLimit()).map(m=>btn('detail:'+m.id,`<small>${clock(m.start)}${extraDay(m,d)}${allScope()?' · '+m.branch:''}</small><b>${who(m)}</b><small class="arrText">${m.delivered?"Delivered":aRow(m)}</small><small>${[m.truck!==null?truckTitle(m):'',m.crew!==null?res('crew',m.crew):''].filter(Boolean).join(' · ')}</small>${need(m)?'<strong>'+shortNeed(m)+'</strong>':''}${showPrice?'<small>'+displayPrice(m)+'</small>':''}`,'weekitem '+(need(m)&&d===0?'attention':''),'',dragSource(m,d))).join('')||'<small>No moves</small>'}${a.length>weekLimit()?btn('day:'+d,'View all '+a.length+ic('chevron-right',14),'outline compact'):''}</div></div>`
+ const phone=small(),loose=m=>!m.delivered&&!m.road&&!crewFull(m)
+ const card=(m,d)=>btn('detail:'+m.id,`<small>${clock(m.start)}${extraDay(m,d)}${allScope()?' · '+m.branch:''}</small><b>${who(m)}</b><small class="arrText">${m.delivered?"Delivered":aRow(m)}</small><small>${[m.truck!==null?truckTitle(m):'',m.crew!==null?res('crew',m.crew):''].filter(Boolean).join(' · ')}</small>${need(m)?'<strong>'+shortNeed(m)+'</strong>':''}${showPrice?'<small>'+displayPrice(m)+'</small>':''}`,'weekitem '+(need(m)&&d===0?'attention':''),'',dragSource(m,d))
+ return `<section class="calendar">${topOfGrid()}${phone?'':surveyList(listDays())}<div class="scroller" tabindex="0" aria-label="Week"><div class="week">${range(7).map(i=>{
+ const d=week(date)+i,a=on(d).filter(m=>!filter||need(m)).sort((x,y)=>(phone?Number(loose(y))-Number(loose(x)):0)||Number(!!need(y))-Number(!!need(x))),left=a.filter(need).length
+ const open=phone?a.filter(loose):[],shown=a.slice(0,weekLimit()),visits=phone&&!filter?matchingSurveys([d]):[]
+ return `<div class="weekday" data-weekday="${d}">${btn('day:'+d,`<div class="flex">${days[D(d).getUTCDay()]} <b>${num(d)}</b>${d===0?tag('Today'):''}</div><small>${plural(a.length,'move')}${left?' · '+left+' open':''}</small>${showPrice?'<small>'+bookedIn(a,d)+'</small>':''}`,'weekhead',fmt(d))}
+ <div class="col">${visits.map(v=>btn('survey:'+v.id,ic('calendar-check-2',14)+'<span>'+(v.start==null?'Survey':clock(v.start,true))+' · '+v.name+'</span>','weekSurvey','Survey · '+v.name+' · '+dayShort(d))).join('')}${open.length?'<div class="weekOpen flex spread"><b>Unassigned</b>'+tag(open.length,'warn')+'</div>':''}${shown.map((m,n)=>(open.length&&n===open.length?'<div class="weekOpen"><b>Assigned</b></div>':'')+card(m,d)).join('')||'<small>No moves</small>'}${a.length>weekLimit()?btn('day:'+d,'View all '+a.length+ic('chevron-right',14),'outline compact'):''}</div></div>`
  }).join('')}</div></div></section>`
 }
 function empty(t,n=''){return `<div class="dempty">${ic('calendar-days',28)}<h3>${t}</h3>${n?'<p>'+n+'</p>':''}</div>`}
@@ -9114,10 +9186,10 @@ function dispatch(cmd){
  setBranch(v)
  hideBranches(true)
  }
- if(c==='format'){if(view!=='Month'){phoneList=v==='List';if(!phoneList)formats[view]=v}}
+ if(c==='format'&&view!=='Month'){phoneLists[view]=v==='List';if(v!=='List')formats[view]=v}
 if(c==='tablet')return tablet(m,+k)
  if(c==='profit')return showProfit(m)
- if(c==='clearPeople')return startPeople(m,null)
+ if(c==='clearPeople'){m.teamDraft=null;return startPeople(m,null,true)}
  if(c==='people')return startPeople(m,k!==undefined?Number(k):m.crew)
  if(c==='person'||c==='remove'||c==='role')return modifyTeam(m,c,k,i)
  if(c==='build')return buildTeam(m)
@@ -9134,7 +9206,7 @@ if(c==='close')return close()
   if(need(m)==='review')return reviewMove(m)
   if(need(m)==='staff')return startPeople(m,m.crew)
   if(need(m)==='retry')return detail(m)
-  return need(m)?pick(m,need(m)):detail(m)
+  return need(m)?pick(m,nextPick(m)):detail(m)
  }
 if(c==='queue')return queueList(v)
  if(c==='review')return reviewMove(m)
@@ -9146,31 +9218,31 @@ if(c==='pick'||c==='choose')return pick(m,k,i===undefined?undefined:Number(i))
  if(c==='list')return listing(v,k)
  if(c==='resource')return resource(v,Number(k))
  if(c==='tools')return open('More',quietMore()+group(['Trucks','Crews'],lane==='truck'?'Trucks':'Crews','group','View timeline by')+btn('options','Calendar settings'+ic('chevron-right'),'workrow spread'),'',dayShort(date))
- if(c==='mobile')phoneList=v==='List'
  if(c==='loose')return open('No '+lane,on(date).filter(m=>lacksLane(m)).slice(2).map(m=>workRow(m)).join(''),'',fmt(date))
  if(c==='more')return open(date===0?'Also today':'Also this day',issues(date).slice(1).map(m=>workRow(m)).join(''),'',fmt(date))
  if(c==='practice')return practice()
 if(c==='jump')return open('Go to a date',`<label class="field">Move date<input type="date" id="jump" value="${D(date).toISOString().slice(0,10)}" required></label>`,btn('goto','Show date','primary'),branch)
-if(c==='options')return open('Calendar settings',`<label class="opt" ${seat.prices?'':'style="display:none"'}><input type="checkbox" id="prices" ${showPrice?'checked':''}> Show booked prices</label><label class="opt"><input type="checkbox" id="allday" ${full?'checked':''}> Show all 24 hours in Day</label><div class="settingrows">${btn('seats','<span>Preview a seat<small>'+seat.name+'</small></span>'+ic('chevron-right'),'workrow spread')}${seat.dispatch&&!disabled()&&!allScope()?btn('windows','<span>Arrival windows<small>'+branch+'</small></span>'+ic('chevron-right'),'workrow spread'):''}${!noData()?btn('share','Link to this view'+ic('chevron-right'),'workrow spread'):''}${btn('practice','Demo controls and reset'+ic('chevron-right'),'workrow spread')}</div><p>Times follow each branch’s local clock. ${allScope()?'Choose one branch to adjust its arrival windows.':''}</p>`,btn('apply','Apply settings','primary'),branch)
- if(c==='apply'){showPrice=seat.prices&&$('#prices').checked;full=$('#allday').checked}
+if(c==='options')return open('Calendar settings',`<label class="opt" ${seat.prices?'':'style="display:none"'}><input type="checkbox" id="prices" ${showPrice?'checked':''}> Show booked prices</label><label class="opt"><input type="checkbox" id="allday" ${full?'checked':''}> Show all 24 hours in Day</label><label class="opt"><input type="checkbox" id="nearby" ${nearby?'checked':''}> Show nearby days in Day · Horizontal</label><div class="settingrows">${btn('seats','<span>Preview a seat<small>'+seat.name+'</small></span>'+ic('chevron-right'),'workrow spread')}${seat.dispatch&&!disabled()&&!allScope()?btn('windows','<span>Arrival windows<small>'+branch+'</small></span>'+ic('chevron-right'),'workrow spread'):''}${!noData()?btn('share','Link to this view'+ic('chevron-right'),'workrow spread'):''}${btn('practice','Demo controls and reset'+ic('chevron-right'),'workrow spread')}</div><p>Times follow each branch’s local clock. ${allScope()?'Choose one branch to adjust its arrival windows.':''}</p>`,btn('apply','Apply settings','primary'),branch)
+ if(c==='apply'){showPrice=seat.prices&&$('#prices').checked;full=$('#allday').checked;nearby=$('#nearby').checked}
  if(c==='goto'){if(!$('#jump').reportValidity())return;date=($('#jump').valueAsNumber-base)/86400000;view='Day'}
  if(c==='mode'||c==='reset')practiceMode(v||c)
  if(c==='normal')mode='normal'
  if(c==='filter')filter=!filter
  if(c==='hours')full=!full
- if(c==='group'){phoneList=false;lane=v==='Trucks'?'truck':'crew';if(tab!=='Calendar'||view==='Month'||formats[view]==='Grid'){tab='Calendar';view='Day';formats.Day='Horizontal'}filter=false}
+ if(c==='group'){lane=v==='Trucks'?'truck':'crew';if(tab!=='Calendar'||view==='Month'||formats[view]==='Grid'){tab='Calendar';view='Day';formats.Day='Horizontal'}phoneLists[view]=false;filter=false}
  if(c==='tab'){tab=v;if(v==='Dashboard')date=0}
  if(c==='view')view=v
  if(c==='today')date=0
- if(c==='day'){phoneList=seat.dispatch&&!allScope();view='Day';date=Number(v);tab='Calendar'}
+ if(c==='day'){phoneLists.Day=seat.dispatch&&!allScope();view='Day';date=Number(v);tab='Calendar'}
  if(c==='next'||c==='prev'){
  const sign=c==='next'?1:-1
  date=view==='Month'?first(date)+(sign>0?monthLen(date):-monthLen(first(date)-1)):date+sign*(view==='Day'?1:7)
  }
- if(['today','day','prev','next','goto','tab','switch','view'].includes(c)){filter=false;showFree=false}
+ if(c==='near')date=Number(v)
+ if(['today','day','near','prev','next','goto','tab','switch','view'].includes(c)){filter=false;showFree=false}
  if(panel.open)close()
  render()
- ;[...app.querySelectorAll('[data-act]')].find(b=>b.dataset.act===cmd)?.focus({preventScroll:true})
+ ;([...app.querySelectorAll('[data-act]')].find(b=>b.dataset.act===cmd)||(c==='near'?app.querySelector('[data-act="jump"]'):null))?.focus({preventScroll:true})
  if(c==='day'||c==='tab'||c==='switch')toTop()
 }
 document.addEventListener('click',e=>{
@@ -9226,6 +9298,12 @@ function totalPrice(items){
  const {missing,text}=addUp(list,m=>m.fee)
  return (text.length?text.join(' + ')+' booked':'')+(missing?(text.length?' · ':'')+missing+' unpriced':'')
 }
+/* Booked value belongs to the day a move starts. Later days still show the move and hold its crew and trucks. */
+const startsIn=(list,from,to=from)=>list.filter(m=>m.day!==null&&m.day>=from&&m.day<=to)
+function bookedIn(list,from,to=from){
+ const open=list.filter(m=>!m.delivered)
+ return !showPrice||!seat.prices||!open.length?'':totalPrice(startsIn(open,from,to))||'$0 booked'
+}
 function issueType(m){
  if(m.unconfirmed)return 'check'
  if(m.unsaved)return 'retry'
@@ -9254,8 +9332,10 @@ function label6(m,short=false){
  return issueLabels[k]||'View move'
 }
 const shortNeed=m=>label6(m,true)
-const taskLabel=m=>need(m)==='crew'?'Choose crew or people':label6(m)
-const simpleLabel=m=>need(m)==='review'?'Compliance':need(m)==='crew'?'Crew or people':need(m)==='truck'?'Choose truck':taskLabel(m)
+/* With a team already waiting, the next step is the truck it needs. */
+const nextPick=m=>need(m)==='crew'&&m.teamDraft&&fleetEditable(m,'crew')&&!trucksOf(m).length&&requiredTrucks(m)>0?'truck':need(m)
+const taskLabel=m=>nextPick(m)!==need(m)?'Choose truck':need(m)==='crew'?'Choose crew or people':label6(m)
+const simpleLabel=m=>need(m)==='review'?'Compliance':nextPick(m)==='truck'?'Choose truck':need(m)==='crew'?'Crew or people':need(m)==='truck'?'Choose truck':taskLabel(m)
 function gridData(){
  return uniq6(listDays().flatMap(d=>on(d))).filter(m=>!filter||need(m))
 }
@@ -9288,6 +9368,7 @@ function overlaps(a,b){
 }
 const keyFields=['day','lastDay','start','end','crew','truck','extras','driverNames']
 const planSnapshot=m=>Object.fromEntries(keyFields.map(k=>[k,Array.isArray(m[k])?[...m[k]]:m[k]]))
+const planMark=m=>JSON.stringify(planSnapshot(m))
 const canTime=m=>seat.dispatch&&local(m)&&!disabled()&&!m.delivered&&!m.road
 const planIssue=m=>{
  if(m.day==null||m.day<0)return 'Choose today or a future date.'
@@ -9318,29 +9399,31 @@ function savePlan(m,patch,text,opts={}){
  if(problem||failNext||unknownNext){
   const unclear=unknownNext&&!problem
   if(!problem)failNext=unknownNext=false
-  m.unsaved={patch,text,problem:problem||(unclear?'Booking not confirmed. Check before trying again.':'Save failed. Your previous booking is unchanged.'),unclear}
+  m.unsaved={patch,text,opts,base:planMark(m),problem:problem||(unclear?'Booking not confirmed. Check before trying again.':'Save failed. Your previous booking is unchanged.'),unclear}
   receipt='';render();return reviewDraft(m)
  }
- if(!opts.undo)history6.push({id:m.id,before:planSnapshot(previous),after:planSnapshot(candidate),label:text})
+ if(!opts.undo)history6.push({id:m.id,before:planSnapshot(previous),after:planSnapshot(candidate),label:text,texts:textMark(m)})
  Object.assign(m,patch,{lastDay:candidate.lastDay,unsaved:null,unconfirmed:false,awaitBooking:false})
+ if(opts.team)m.teamDraft=null
+ const mark=opts.undo?history6.findLast(o=>o.id===m.id)?.texts:null
  if(opts.undo)history6.splice(history6.findLastIndex(o=>o.id===m.id),1)
  if(held(m)){
-  if(!m.waiting)m.beforeHold=planSnapshot(previous)
+  if(!m.waiting){m.beforeHold=planSnapshot(previous);m.beforeTexts=textMark(m)}
   m.waiting=true
   text='Plan held for compliance. It will retry when cleared.'
  }else m.waiting=false
- const sent=syncBooking(m,previous)
+ const sent=syncBooking(m,previous,mark)
  if(sent)text+=' '+plural(sent,'crew text')+' simulated.'
  if(m.tripFailed)text+=' Trip update failed.'
- if(patch.day!==undefined&&patch.day!==previous.day&&!guest){date=m.day??0;tab=m.day===null?'Schedule':'Calendar';view='Day';filter=false;boardQuery='';lens='all'}
+ if(patch.day!==undefined&&patch.day!==previous.day&&!guest&&!(tab==='Calendar'&&view==='Day'&&(opts.stay||onDay(m,date)))){date=m.day??0;tab=m.day===null?'Schedule':'Calendar';view='Day';filter=false;boardQuery='';lens='all'}
  noteChange(m,text);detail(m)
 }
-function syncBooking(m,previous){
+function syncBooking(m,previous,mark){
  if(!crewOK(m)||planOnly(m))m.tripFailed=false
  const allowed=crewOK(m)&&!planOnly(m)&&!m.unsaved&&m.day!==null&&m.day>=0
  m.notified=allowed?'Crew text simulated':''
  if(failTrip6&&allowed&&(JSON.stringify(planSnapshot(m))!==JSON.stringify(planSnapshot(previous)))){m.tripFailed=true;failTrip6=false}
- return opsSync(m,previous)
+ return opsSync(m,previous,mark)
 }
 function undo6(m){
  const item=history6.findLast(x=>x.id===m.id)
@@ -9351,7 +9434,7 @@ function reviewDraft(m){
  if(!f)return detail(m)
  const proposed={...m,...f.patch}
  open(f.unclear?'Booking not confirmed':'Change not saved',facts(m)+'<div class="notice" role="alert">'+esc(f.problem)+'</div><h4>Proposed plan</h4>'+line('Date',dayRange(proposed))+line('Crew hours',span(proposed))+line('Crew',res('crew',proposed.crew))+line('Trucks',trucksOf(proposed).map(t=>res('truck',t)).join(', ')||'None')+'<p>The previous plan stays in place until this change saves.</p>',
- btn('recover:'+m.id,f.unclear?'Check booking':'Try again','primary')+btn('discard:'+m.id,'Discard change','textlink'),who(m),'detail:'+m.id)
+ f.newer?btn('discard:'+m.id,'Keep the newer booking','primary')+btn('recover:'+m.id,'Use my change instead','textlink'):btn('recover:'+m.id,f.unclear?'Check booking':'Try again','primary')+btn('discard:'+m.id,'Discard change','textlink'),who(m),'detail:'+m.id)
 }
 function fieldDay6(d){return D(d).toISOString().slice(0,10)}
 function timing(m){
@@ -9412,10 +9495,11 @@ const fleetDriverReady = (name, move) => fleetIsDriver(name) && !(cardExpires(na
 const fleetDriverIssue = (name, move) => fleetIsDriver(name) && !fleetDriverReady(name, move) ? 'Medical card expires Dec 18' : ''
 const fleetCrewDrivers = (crew, move) => {
   const roster = crew.slice(2)
-  return (crew.drivers || roster.filter(fleetIsDriver)).filter(name => fleetDriverReady(name, move))
+  /* The lead runs the tablet, so someone else has to cover each powered truck. */
+  return (crew.drivers || roster.filter(fleetIsDriver)).filter(name => name !== roster[0] && fleetDriverReady(name, move))
 }
 const fleetDrivers = move => move.crew == null ? [] : Array.isArray(move.driverNames)
-  ? move.driverNames.filter(name => members(move).includes(name) && fleetDriverReady(name, move))
+  ? move.driverNames.filter(name => name !== lead(move) && members(move).includes(name) && fleetDriverReady(name, move))
   : fleetCrewDrivers(crews[move.crew], move)
 const pairApart = []
 const fleetPairWarning = names => pairApart.length && pairApart.every(name => names.includes(name)) ? pairApart.join(' and ') + ' are usually scheduled separately. Check with them before saving.' : ''
@@ -9528,12 +9612,26 @@ function showFleetPicker(move, preferred, error = '') {
   const hint = none ? '<p class="hint">'+ic('info')+' No single crew has '+plural(move.count,'mover')+' free for these hours. Choose people instead.</p>' : planOnly(move) ? '<p class="hint">'+ic('info')+' A selection will wait for compliance clearance.</p>' : '<p class="hint">'+ic('info')+' Choosing an available '+kind+' saves the assignment.</p>'
   const footer = !truck ? btn('people:'+move.id,'Choose people','primary') : btn('detail:'+move.id,'Back to move','outline')
   const assigned = truck && trucksOf(move).length ? `<details class="fleetReveal"><summary>Assigned trucks · ${trucksOf(move).length}</summary>${fleetAssignedTrucks(move)}</details>` : ''
-  open(title, count + error + controls + hint + '<div id="fleetResults"></div>' + assigned, footer, who(move), 'detail:'+move.id)
+  const waiting = !move.teamDraft ? '' : '<div class="notice">'+(truck ? trucksOf(move).length ? '' : 'The crew draft is waiting for this truck. They will be booked together.' : 'A crew draft is waiting. Choosing a crew here replaces it.')+'</div>'
+  open(title, count + error + (waiting.includes('></') ? '' : waiting) + controls + hint + '<div id="fleetResults"></div>' + assigned, footer, who(move), 'detail:'+move.id)
   fillFleetResults(move, preferred)
   $('#fleetQuery').addEventListener('input',event => {
     fleetSearch.query = event.target.value
     fillFleetResults(move, preferred)
   })
+}
+/* Up to three crews worth a look, each with the reason. Worked out before any search, so typing never promotes one. */
+function crewIdeas(move) {
+  if (move.day == null) return []
+  const rigs = trucksOf(move), days = range(spanDays(move)).map(i => move.day+i)
+  const powered = Math.max(fleetPowered(rigs), requiredTrucks(move))
+  return choices(move,'crew').filter(x => !x.why && !x.current && fleetCrewDrivers(crews[x.i],move).length >= powered).map(x => {
+    const others = uniq6(days.flatMap(dayJobs)).filter(job => job.id !== move.id && fleetHolds(job) && overlapsRoster(job,'crew',x.i))
+    const same = others.find(job => job.crew === x.i && trucksOf(job).some(t => rigs.includes(t)))
+    const rank = same ? 0 : others.length ? 2 : 1
+    return {...x, rank, reason: same ? 'Already with '+res('truck',trucksOf(same).find(t => rigs.includes(t)))+' '+(days.length>1?'on '+dayShort(Math.max(same.day,move.day)):'that day')+', '+span(same) :
+      rank === 1 ? days.length > 1 ? 'Free all '+days.length+' days' : 'Free all day' : 'Free for these hours, '+span(move)}
+  }).sort((a,b) => a.rank-b.rank || a.size-b.size || a.i-b.i).slice(0,3)
 }
 function fillFleetResults(move, preferred) {
   const kind = fleetSearch.kind
@@ -9546,13 +9644,15 @@ function fillFleetResults(move, preferred) {
   })
   const available = candidates.filter(x => !x.why && !x.current)
   const barred = candidates.filter(x => x.why || x.current)
-  const suggestion = available.find(x => x.i === preferred) || available[0]
+  const ideas = kind === 'crew' ? crewIdeas(move) : []
+  const suggestion = kind === 'crew' ? null : choices(move,kind).find(x => !x.why && !x.current)
   const option = ({i,why,borrowed,current}) => {
     const extra = current ? 'Already assigned' : why || (info(kind,i)+(borrowed ? ' · '+assetHome(trucks[i]) : ''))
     const hint = kind === 'crew' && !current && !why ? '<small>'+esc(crews[i].slice(2).join(' · '))+'</small>' : ''
+    const idea = ideas.find(x => x.i === i)
     const suggested = suggestion?.i === i ? tag('Suggested') : ic('chevron-right',16)
     return btn('fleet:'+move.id+':choose:'+kind+':'+i,
-      symbol(kind)+'<span class="grow"><b>'+esc(res(kind,i))+'</b><small>'+esc(extra)+'</small>'+hint+'</span>'+(current || why ? '' : suggested),
+      symbol(kind)+'<span class="grow"><b>'+esc(res(kind,i))+'</b><small>'+esc(extra)+'</small>'+hint+(idea ? '<small class="whyCrew">'+esc(idea.reason)+'</small>' : '')+'</span>'+(current || why ? '' : suggested),
       'choice fleetChoice', '', current || why ? 'disabled' : '')
   }
   const localAvailable = available.filter(x => !x.borrowed)
@@ -9562,7 +9662,7 @@ function fillFleetResults(move, preferred) {
   const moreTrucks = show(search ? 'Available from other branches' : 'Available from nearby branches', firstOther) +
     (borrowing.length>firstOther.length ? `<details class="fleetReveal"><summary>${borrowing.length-firstOther.length} more from nearby branches</summary><div class="choices">${borrowing.slice(firstOther.length).map(option).join('')}</div></details>` : '')
   const people = kind === 'crew' ? fleetPickerPeople(move, search) : ''
-  $('#fleetResults').innerHTML = show(kind === 'truck' ? 'Available here' : 'Crews', localAvailable) + moreTrucks +
+  $('#fleetResults').innerHTML = (kind === 'truck' ? show('Available here', localAvailable) : show('Suggested', ideas.map(x => localAvailable.find(y => y.i === x.i)).filter(Boolean)) + show('Other free crews', localAvailable.filter(x => !ideas.some(y => y.i === x.i)))) + moreTrucks +
     (!available.length && !people ? '<p>'+(search ? 'No available matches.' : 'No '+(kind==='truck'?'trucks':'crews')+' available for these hours.')+'</p>' : '') + people +
     (barred.length ? `<details class="fleetReveal"><summary>Unavailable · ${barred.length}</summary><div class="choices">${barred.map(option).join('')}</div></details>` : '')
 }
@@ -9593,30 +9693,68 @@ function commit(move, kind, id) {
   if (kind === 'crew') {
     if (move.crew === index) return
     draft = null
-    return savePlan(move,{crew:index,driverNames:null},res('crew',index)+' assigned.')
+    return savePlan(move,{crew:index,driverNames:null},res('crew',index)+' assigned.',{team:true})
   }
   const list = trucksOf(move)
   if (list.includes(index)) return
   const remembered = fleetSearch.id === move.id && fleetSearch.kind === 'truck' ? fleetSearch.replace : null
+  if (move.teamDraft && !list.length) return bookDraft(move,[index])
   const slot = remembered ?? (list.length >= requiredTrucks(move) ? list.at(-1) : null)
   const next = slot == null ? [...list,index] : list.map(truck => truck === slot ? index : truck)
   savePlan(move,fleetRosterPatch(next),res('truck',index)+' assigned.')
 }
-function startPeople(move,index) {
+/* A team waiting for a truck lives beside the booking. No other desk, text or trip reads it. */
+const copyTeam = team => ({...team, people:[...team.people], drivers:[...team.drivers], trucks:[...team.trucks]})
+const teamWaits = move => requiredTrucks(move) > 0 && !draft.trucks.length
+const staysBooked = move => move.crew == null ? 'Nothing is booked yet.' : res('crew',move.crew)+' stays booked until then.'
+function rememberTeam(move) {
+  if (draft?.id !== move.id) return
+  draft.dirty = true
+  move.teamDraft = draft.people.length ? copyTeam(draft) : null
+}
+function keepTeam(move) {
+  if (draft?.id !== move.id || !draft.people.length || !fleetEditable(move,'crew')) return
+  rememberTeam(move); draft = null
+  render(); receipt = 'Crew draft kept. '+(move.crew == null ? 'Nothing is booked yet.' : 'The current booking has not changed.')
+  detail(move)
+}
+function dropTeam(move, sure=false) {
+  const team = move.teamDraft
+  if (!team) return detail(move)
+  if (!sure) return open('Discard this crew draft?','<p>'+plural(team.people.length,'person').replace('persons','people')+(team.lead ? ', led by '+esc(team.lead) : '')+'. '+(move.crew == null ? 'Nothing is booked from it.' : res('crew',move.crew)+' stays booked either way.')+'</p>',
+    btn('resumeTeam:'+move.id,'Keep editing','primary')+btn('dropTeamNow:'+move.id,'Discard draft','textlink'),who(move),'detail:'+move.id)
+  move.teamDraft = null; draft = null
+  render(); receipt = 'Crew draft discarded. The booking has not changed.'; detail(move)
+}
+/* The truck the team was waiting for: crew and truck replace the booking together, in one save. */
+function bookDraft(move, list, extra={}) {
+  if (!fleetEditable(move,'crew') || !move.teamDraft) return
+  draft = copyTeam(move.teamDraft); draft.trucks = list.slice()
+  fleetReadyRoles(move)
+  const {truck,extras,...when} = extra
+  if (draftIssue({...move,...when}) || draft.base !== planMark(move)) { rememberTeam(move); return people(move) }
+  buildTeam(move,when)
+}
+function startPeople(move,index,clean=false) {
   if (!fleetEditable(move,'crew')) return detail(move)
+  if (move.teamDraft && !clean) {
+    draft = copyTeam(move.teamDraft)
+    if (trucksOf(move).length) draft.trucks = trucksOf(move)
+    return people(move)
+  }
   const crew = index == null ? null : crews[index]
   draft = {
     id: move.id, people: crew ? crew.slice(2) : [], origin: crew?.built ? crew.origin : index,
     lead: crew?.[2] || '', drivers: crew ? fleetCrewDrivers(crew,move) : [], trucks:trucksOf(move),
-    find: '', everyone: false, manualDrivers: false
+    find: '', everyone: false, manualDrivers: false, base: planMark(move), dirty: false
   }
   people(move)
 }
 function fleetReadyRoles(move) {
   const candidates = draft.people.filter(eligibleLead)
   if (!draft.lead && candidates.length === 1) draft.lead = candidates[0]
-  draft.drivers = draft.drivers.filter(name => draft.people.includes(name) && fleetDriverReady(name,move))
-  if (!draft.manualDrivers) draft.drivers = draft.people.filter(name => fleetDriverReady(name,move))
+  draft.drivers = draft.drivers.filter(name => name!==draft.lead && draft.people.includes(name) && fleetDriverReady(name,move))
+  if (!draft.manualDrivers) draft.drivers = draft.people.filter(name => name!==draft.lead && fleetDriverReady(name,move))
 }
 function draftIssue(move) {
   const form = draft
@@ -9633,20 +9771,24 @@ if (form.trucks.some(index=>clash(move,'truck',index))) return 'Choose an availa
 function people(move,error='',stay=false) {
   fleetReadyRoles(move)
   const form = draft
+  const stale = form.base !== planMark(move)
+  if (stale) { form.base = planMark(move); form.changed = true; if (move.teamDraft) Object.assign(move.teamDraft,{base:form.base,changed:true}) }
+  const waits = teamWaits(move)
   const issue = draftIssue(move)
   const role = (name,type,i,selected) => btn('role:'+move.id+':'+type+':'+i,(selected ? ic('check',13) : '')+(type==='lead' ? 'Lead' : 'Driver'),'rolebtn',type==='lead' ? 'Set '+name+' as lead' : 'Toggle '+name+' as driver','aria-pressed="'+selected+'"')
   const picked = form.people.map((name,i)=>`<div class="selectedperson"><span class="grow"><b>${esc(name)}</b>${fleetDriverIssue(name,move) ? '<small>'+fleetDriverIssue(name,move)+'</small>' : ''}</span>
-     ${eligibleLead(name) ? role(name,'lead',i,form.lead===name) : ''}${fleetDriverReady(name,move) ? role(name,'driver',i,form.drivers.includes(name)) : ''}
+     ${eligibleLead(name) ? role(name,'lead',i,form.lead===name) : ''}${form.lead!==name && fleetDriverReady(name,move) ? role(name,'driver',i,form.drivers.includes(name)) : ''}
      ${btn('remove:'+move.id+':'+i,ic('x',16),'icon','Remove '+name)}</div>`).join('')
   const truckChoices = choices(move,'truck').filter(x=>!x.why && (!x.borrowed || nearRank(move,x.i) !== 9))
   const truck = requiredTrucks(move)===0 ? '' : trucksOf(move).length ? '<small>'+form.trucks.map(index=>res('truck',index)).join(' · ')+'</small>' :
-    `<label class="field">Truck (optional)<select id="teamTruck"><option value="">Assign a truck later</option>${truckChoices.map(({i,borrowed})=>`<option value="${i}" ${form.trucks.includes(i)?'selected':''}>${res('truck',i)}${borrowed?' · '+esc(assetHome(trucks[i])):''}</option>`).join('')}</select></label>`
+    `<label class="field">Truck for this crew<select id="teamTruck"><option value="">Choose later · keep as draft</option>${truckChoices.map(({i,borrowed})=>`<option value="${i}" ${form.trucks.includes(i)?'selected':''}>${res('truck',i)}${borrowed?' · '+esc(assetHome(trucks[i])):''}</option>`).join('')}</select></label>`
   const warning = fleetPairWarning(form.people)
   const summary = `<div class="teamchosen"><div class="flex spread"><h4>${form.people.length} selected · ${move.count} needed</h4>${form.people.length ? btn('clearPeople:'+move.id,'Clear','textlink') : ''}</div>
-    ${picked}<small>${form.lead ? esc(form.lead)+' handles the tablet' : 'Choose one lead for the tablet'}${requiredTrucks(move)>0 ? ' · '+plural(form.drivers.length,'driver')+', '+requiredTrucks(move)+' needed' : ''}</small></div>`
-  const footer = error + '<div class="hint">'+ic('info')+'<span>'+esc(issue||'This roster will apply to this move.')+'</span></div>'+
-    btn('build:'+move.id,planOnly(move)?'Save crew plan':'Save crew','primary','',issue?'disabled':'')
-  open('Choose people',`<div class="fleetCount"><b>${fleetTime(move)}</b>${trucksOf(move).length ? truck : ''}</div>${summary}
+    ${picked}<small>${form.lead ? esc(form.lead)+' handles the tablet' : 'Choose one lead for the tablet'}${requiredTrucks(move)>0 ? ' · '+plural(form.drivers.length,'driver')+' besides the lead, '+requiredTrucks(move)+' needed' : ''}</small></div>`
+  const footer = error + '<div class="hint">'+ic('info')+'<span>'+esc(!form.people.length ? 'Choose people for this move.' : waits ? 'Add a truck to book this team. '+staysBooked(move) : issue||'This roster will apply to this move.')+'</span></div>'+
+    (waits ? btn('keepTeam:'+move.id,'Keep crew draft','primary','',form.people.length?'':'disabled') : btn('build:'+move.id,planOnly(move)?'Save crew plan':'Save crew','primary','',issue?'disabled':''))+
+    (move.teamDraft ? btn('dropTeam:'+move.id,'Discard draft','textlink') : '')
+  open('Choose people',`${form.changed ? '<div class="notice">The booking changed after this draft was started. It now has '+esc(res('crew',move.crew).replace(/^No /,'no '))+' and '+esc(trucksOf(move).length?truckTitle(move):'no truck')+'. Saving replaces it.</div>' : ''}<div class="fleetCount"><b>${fleetTime(move)}</b>${trucksOf(move).length ? truck : ''}</div>${summary}
     ${warning ? '<div class="notice">'+esc(warning)+'</div>' : ''}${!trucksOf(move).length ? truck : ''}
     <label class="locinput">${ic('search')}<input id="personQuery" placeholder="Find a person or crew" aria-label="Find a person or crew" type="search" value="${esc(form.find)}"></label>
     <div id="workerlist"></div>`,footer,who(move),'pick:'+move.id+':crew',stay)
@@ -9654,6 +9796,7 @@ function people(move,error='',stay=false) {
   input.oninput = event => {form.find=event.target.value;fleetPeopleResults(move)}
   if ($('#teamTruck')) $('#teamTruck').onchange = event => {
     form.trucks = event.target.value==='' ? [] : [Number(event.target.value)]
+    rememberTeam(move)
     people(move,'',true)
     $('#teamTruck')?.focus({preventScroll:true})
   }
@@ -9686,17 +9829,21 @@ function modifyTeam(move,command,key,index) {
   } else {
     const name = form.people[Number(index)]
     if (key==='lead' && eligibleLead(name)) form.lead=name
-    if (key==='driver' && fleetDriverReady(name,move)) {
+    if (key==='driver' && name!==form.lead && fleetDriverReady(name,move)) {
       form.manualDrivers = true
       form.drivers = form.drivers.includes(name) ? form.drivers.filter(driver=>driver!==name) : [...form.drivers,name]
     }
   }
+  fleetReadyRoles(move)
+  rememberTeam(move)
   people(move,'',true)
   if (command==='role') panel.querySelector('[data-act="role:'+move.id+':'+key+':'+index+'"]')?.focus({preventScroll:true})
   else if (command === 'person' && !small()) $('#personQuery')?.focus({preventScroll:true})
 }
-function buildTeam(move) {
-  if (!fleetEditable(move,'crew') || draft?.id!==move.id || draftIssue(move)) return
+function buildTeam(move,when={}) {
+  if (!fleetEditable(move,'crew') || draft?.id!==move.id || draftIssue({...move,...when})) return
+  if (teamWaits(move)) return keepTeam(move)
+  if (draft.base !== planMark(move)) return people(move,'',true)
   const form = draft
   const names = [...new Set([form.lead,...form.drivers,...form.people])]
   const origin = crews[form.origin]
@@ -9707,7 +9854,7 @@ function buildTeam(move) {
   const team = Object.assign([title,names.length,...names],{home:home(move.branch),origin:form.origin,built:true,drivers:form.drivers.slice()})
   const index = crews.push(team)-1
   draft = null
-  savePlan(move,{...fleetRosterPatch(form.trucks),crew:index,driverNames:form.drivers.slice()},plural(names.length,'person').replace('persons','people')+' assigned. '+form.lead+' leads.')
+  savePlan(move,{...when,...fleetRosterPatch(form.trucks),crew:index,driverNames:form.drivers.slice()},plural(names.length,'person').replace('persons','people')+' assigned. '+form.lead+' leads.',{team:true})
 }
 function fleetDispatch(command) {
   const [,id,action,kind,value] = command.split(':')
@@ -9778,7 +9925,7 @@ function opsStart(m){
    const key=opsSteps[i].key,hour=m.day===0&&!m.delivered?Math.min(opsHour(m,key),here-(n-i)*.25):opsHour(m,key)
    return {key,hour,time:clock(hour)+' '+opsZone(m),by:lead(m)||'Crew lead'}
   }),
-  texts:[],history:[{label:'Move booked',time:'Sales',by:'Branch office'}],notes:(seed.notes||[]).map(x=>({...x})),
+  texts:[],booking:1,bookings:1,history:[{label:'Move booked',time:'Sales',by:'Branch office'}],notes:(seed.notes||[]).map(x=>({...x})),
   close:{proof:seed.proof??(m.delivered?'Signed delivery receipt':''),issue:seed.issue||'',damage:seed.damage||'',resolvedIssue:false,resolvedDamage:false,get balance(){return m.owed}},
   access:seed.access??'Pickup and delivery access reviewed'
  }
@@ -9787,7 +9934,19 @@ function opsStart(m){
  if(opsBooked(m)&&!m.delivered&&m.day!==null&&m.day>=0){opsTextTeam(m,true);m.notified='Crew text simulated'}
 }
 const opsTextEpoch=m=>[m.day,m.lastDay??m.day,m.start,m.end].join('|')
-const opsTextsNow=m=>m.ops?.texts.filter(t=>t.epoch===opsTextEpoch(m))??[]
+/* A text counts only for the booking it was sent for, and only while that person stays on it. */
+const opsTextsNow=m=>m.ops?.texts.filter(t=>t.booking===m.ops.booking&&!t.ended)??[]
+const textMark=m=>({booking:m.ops.booking,sent:m.ops.texts.length,ended:m.ops.texts.map(t=>t.ended)})
+/* Undo brings the earlier booking back with its confirmations, unless someone has been texted since. */
+function textBack(m,mark){
+ if(!mark||m.ops.texts.length!==mark.sent)return false
+ m.ops.booking=mark.booking;m.ops.texts.forEach((t,i)=>{t.ended=mark.ended[i]})
+ return true
+}
+function opsRebook(m,before){
+ if(opsTextEpoch(before)!==opsTextEpoch(m)||m.crew===null&&before.crew!==null)m.ops.booking=++m.ops.bookings
+ else for(const t of opsTextsNow(m))if(!members(m).includes(t.name))t.ended=true
+}
 function opsTextTeam(m,seedText=false){
  if(!m.ops||!opsCrewAssigned(m))return 0
  const old=opsTextsNow(m),roster=members(m)
@@ -9798,13 +9957,14 @@ function opsTextTeam(m,seedText=false){
   const confirm=seedText&&(m.road||i===0)&&state==='Delivered to carrier'?'Dec 15':''
   const reply=seedText&&i===1&&!confirm&&state!=='Send failed'?'Will meet you at pickup.':''
   const message='You’re on '+who(m)+', '+opsDate(m)+'. Crew hours '+span(m)+' '+opsZone(m)+'. Open My Day to confirm.'
-  m.ops.texts.unshift({name,state,confirm,reply,message,day:opsDate(m),epoch:opsTextEpoch(m),when:seedText?'Dec 15':clock(nowIn(zoneOf(m)))+' '+opsZone(m)})
+  m.ops.texts.unshift({name,state,confirm,reply,message,day:opsDate(m),booking:m.ops.booking,ended:false,when:seedText?'Dec 15':clock(nowIn(zoneOf(m)))+' '+opsZone(m)})
   if(state==='Delivered to carrier')sent++
  })
  return sent
 }
-function opsSync(m,before){
+function opsSync(m,before,mark){
  if(!m.ops)return
+ if(before&&!textBack(m,mark))opsRebook(m,before)
  const previousTeam=before&&before.crew!==null?crews[before.crew]?.slice(2).join('|'):''
  const teamChanged=previousTeam!==members(m).join('|')
  const hoursChanged=before&&opsTextEpoch(before)!==opsTextEpoch(m)
@@ -9903,11 +10063,11 @@ function opsTextDrawer(m){
    (t?esc(t.state+(t.confirm?' · Confirmed '+t.confirm:t.state==='Delivered to carrier'?' · Awaiting confirmation':'')):'No text yet')+'</small>'+
    (t?.reply?'<small>Reply · '+esc(t.reply)+'</small>':'')+
    (t?'<details><summary>'+esc(previous?'Earlier text · '+t.day+' · '+t.when:'Text content · '+t.when)+'</summary><p>'+esc(t.message)+'</p></details>':'')+'</div></div>').join('')
- const previous=history.filter(t=>t.epoch!==opsTextEpoch(m)||now.find(one=>one.name===t.name)!==t||!roster.includes(t.name))
+ const previous=history.filter(t=>now.find(one=>one.name===t.name)!==t)
  const body=(m.crew===null?'<p>Choose a crew to see who will be contacted.</p>':'<p>Confirmation comes from the crew’s link. A reply is listed separately.</p><div class="facts">'+records(latest)+'</div>')+
   (canSend&&!crewOK(m)?'<p>This crew is booked. You can text them before a truck is assigned.</p>':'')+
   (planOnly(m)?'<div class="notice">The booking is on hold. Crew texts are paused.</div>':'')+
-  (previous.length?'<details><summary>Earlier texts · '+previous.length+'</summary>'+records(previous.map(t=>[t.name,t]),true)+'</details>':'')
+  (previous.length?'<details><summary>Earlier texts · '+previous.length+'</summary><small>Sent for an earlier booking or try. They do not confirm this one.</small>'+records(previous.map(t=>[t.name,t]),true)+'</details>':'')
  const button=canSend&&unsent?opsButton('send',m,now.some(t=>t.state==='Delivered to carrier')?'Text anyone missed':'Text the crew','primary'):opsBack(m)
  opsMount(m,'Crew messages',body,button)
 }
@@ -10583,7 +10743,7 @@ function boardMonthGrid(month, items) {
 function monthBoard() {
   const daysInMonth = range(monthLen(date)).map((n) => first(date) + n);
   const items = [...new Map(daysInMonth.flatMap((day) => boardMonthItems(null, day)).map((m) => [m.id, m])).values()];
-  const subtotal = totalPrice(items);
+  const subtotal = bookedIn(items, daysInMonth[0], daysInMonth.at(-1));
   return '<section class="calendar"><div class="gridhead flex spread"><span class="small">' +
     esc(plural(items.length, 'move') + (subtotal ? ' · ' + subtotal : '')) + '</span>' +
     btn('filter', ic('list-filter', 16) + (filter ? 'Show all' : 'Needs attention'), 'plainfilter', '', 'aria-pressed="' + filter + '"') +
@@ -10731,7 +10891,7 @@ function redoHold(m,before,msg){
  if(!held(m)&&failRetry6&&crewOK(m))failRetry6=false
  if(why){
    m.awaitBooking=true
-   m.unsaved={patch:planSnapshot(m),text:'Plan saved after review.',problem:why}
+   m.unsaved={patch:planSnapshot(m),text:'Plan saved after review.',base:planMark(m),problem:why}
    msg+=' Check the plan before booking.'
  }else if(!held(m)&&held(before)&&crewOK(m))msg+=' Booking saved.'
  const sent=syncBooking(m,before)
@@ -10788,7 +10948,8 @@ function openSearch(){
 function results6(){
  const all=jobs.filter(m=>local(m)&&matchesMove(m,q)).sort((a,b)=>Math.abs((a.day??1000)-date)-Math.abs((b.day??1000)-date)||a.start-b.start)
  const s=matchingSurveys(range(8).map(i=>i-1),q)
- $('#results').innerHTML=`<h4>${plural(all.length,'move')} · ${plural(s.length,'survey')}</h4>${(q?s.slice(0,10):s.slice(0,2)).map(surveyRow).join('')}${all.slice(0,60).map(m=>workRow(m,true,true)).join('')}${s.length>10||all.length>60?'<small>Showing the closest matches. Refine your search for more.</small>':''}${!s.length&&!all.length?empty('No matches'):''}`
+ const term=q.trim(),idle=term.length<2?[]:['truck','crew'].flatMap(k=>inv(k).map((x,i)=>({k,i,x})).filter(({x})=>!x.built&&visibleAsset(x)&&txtMatch([x[0],...(k==='crew'?x.slice(2):[])].join(' '),term))).slice(0,6)
+ $('#results').innerHTML=`<h4>${plural(all.length,'move')} · ${plural(s.length,'survey')}</h4>${idle.map(({k,i,x})=>btn('resource:'+k+':'+i,symbol(k)+'<span class="grow"><b>'+esc(res(k,i))+'</b><small>'+esc((allScope()?x.home+' · ':'')+dayShort(date))+'</small></span><span class="rowend">'+(dayJobs(date).some(m=>fleetHolds(m)&&overlapsRoster(m,k,i))?'Booked':outToday(k,i,date)?'Not available':'Free all day')+'</span>'+ic('chevron-right'),'workrow')).join('')}${(q?s.slice(0,10):s.slice(0,2)).map(surveyRow).join('')}${all.slice(0,60).map(m=>workRow(m,true,true)).join('')}${s.length>10||all.length>60?'<small>Showing the closest matches. Refine your search for more.</small>':''}${!s.length&&!all.length&&!idle.length?empty('No matches'):''}`
  $('.foot .primary').disabled=!q.trim()&&lens==='all'
 }
 function capacity6(d,k){
@@ -10846,13 +11007,13 @@ function dash(){
  const all=on(0),active=all.filter(m=>!m.delivered)
  const counts=[['Awaiting assignment',active.filter(m=>!crewOK(m)||planOnly(m))],['Assigned',active.filter(m=>crewOK(m)&&!planOnly(m)&&!m.road)],['Under way',active.filter(m=>m.road)],['Delivered',all.filter(m=>m.delivered)]]
  return `<div class="dashdate flex spread"><h2>Today · ${fmt(0)}</h2>${!small()||!seat.dispatch?tripEntry7():""}${btn('day:0','Open calendar'+ic('arrow-right'),'outline')}</div>${seat.dispatch?work():''}
- <div class="dashWrap"><section class="dcard">${dashboardWeek()}</section><section class="dcard"><div class="flex spread"><h4>Today’s moves</h4><b>${totalPrice(active)}</b></div>${counts.map(([n,list],i)=>btn('stage:'+i,`<span class="grow"><b>${n}</b><small>${totalPrice(list)}</small></span>${tag(list.length,i===0&&list.length?'warn':'')}${ic('chevron-right')}`,'workrow')).join('')}${surveyList([0])}</section></div>${opsDashboard()}`
+ <div class="dashWrap"><section class="dcard">${dashboardWeek()}</section><section class="dcard"><div class="flex spread"><h4>Today’s moves</h4><b>${bookedIn(active,0)}</b></div>${counts.map(([n,list],i)=>btn('stage:'+i,`<span class="grow"><b>${n}</b><small>${bookedIn(list,0)}</small></span>${tag(list.length,i===0&&list.length?'warn':'')}${ic('chevron-right')}`,'workrow')).join('')}${surveyList([0])}</section></div>${opsDashboard()}`
 }
 function viewStage(i){
  const items=on(0).filter(m=>m.delivered?i===3:m.road?i===2:crewOK(m)&&!planOnly(m)?i===1:i===0)
  open(['Awaiting assignment','Assigned','Under way','Delivered'][i],items.map(m=>workRow(m,false,true)).join('')||empty('No moves in this stage'),btn('close','Done','outline'),dayShort(0))
 }
-const linkParts=m=>new URLSearchParams({branch:codeOf(m?m.branch:branch)||'ALL',date:m?.day??date,tab:m?'Calendar':tab,view:m?'Day':view,...(tab==='Calendar'&&view!=='Month'&&!m?{layout:formats[view]}:{}),...(m?{move:m.id}:{})}).toString()
+const linkParts=m=>new URLSearchParams({branch:codeOf(m?m.branch:branch)||'ALL',date:m?.day??date,tab:m?'Calendar':tab,view:m?'Day':view,...(tab==='Calendar'&&view!=='Month'&&!m?{layout:formats[view],phone:layoutName()==='List'?'list':'board'}:{}),...(nearby&&!m?{nearby:1}:{}),...(m?{move:m.id}:{})}).toString()
 function copyCalendar(m){
  const online=/^https?:$/.test(location.protocol),back=m?'detail:'+m.id:'options'
  if(!online)return open('Link to this '+(m?'move':'view'),'<p>Links work from the shared web address. This copy is open from a file, so there is nothing to share yet.</p>',btn(back,'Back','outline'),branch,back)
@@ -10864,23 +11025,26 @@ function followLink(){
  if(!hash.startsWith('#dispatch?'))return false
  const h=new URLSearchParams(hash.slice(10)),code=h.get('branch'),day=h.get('date')
  pull()
- setBranch(BRANCH_MAP[code]?cityOf(code):allName())
+ setBranch(BRANCH_MAP[code]&&seat.where.includes(cityOf(code))?cityOf(code):allName())
  if(['Dashboard','Calendar','Schedule'].includes(h.get('tab')))tab=h.get('tab')
  if(['Day','Week','Month'].includes(h.get('view')))view=h.get('view')
  if(day!==null&&Number.isInteger(+day)&&Math.abs(+day)<3660)date=+day
  if(tab==='Dashboard')date=0
  if(['Horizontal','Vertical','Grid'].includes(h.get('layout'))&&view!=='Month')formats[view]=h.get('layout')
+ if(['list','board'].includes(h.get('phone'))&&view!=='Month')phoneLists[view]=h.get('phone')==='list'
+ nearby=h.get('nearby')==='1'
  state.nav='dispatch';render()
  const m=byId(h.get('move'));if(m&&local(m))detail(m)
  return true
 }
+const teamLine=m=>'Crew draft · '+plural(m.teamDraft.people.length,'person').replace('persons','people')+(m.teamDraft.lead?', '+m.teamDraft.lead+' leads':'')+(trucksOf(m).length||!requiredTrucks(m)?'':' · Needs a truck')
 function viewLinks(){
- const affected=jobs.filter(m=>local(m)&&m.unsaved)
- return (narrowed()?'<div class="flex spread filterLine"><b>'+[lens==='all'?'':lenses.find(x=>x[0]===lens)[1],boardQuery?'Matching “'+esc(boardQuery)+'”':''].filter(Boolean).join(' · ')+'</b>'+orient7()+''+btn('unfilter','Show all moves '+ic('x',15),'textlink')+'</div>':'')+(affected.length&&seat.dispatch?'<div class="notice flex spread">'+plural(affected.length,'unsaved change')+btn('drafts','Review changes','outline compact')+'</div>':'')
+ const affected=jobs.filter(m=>local(m)&&m.unsaved),teams=jobs.filter(m=>local(m)&&m.teamDraft&&canTime(m)).length
+ return (narrowed()?'<div class="flex spread filterLine"><b>'+[lens==='all'?'':lenses.find(x=>x[0]===lens)[1],boardQuery?'Matching “'+esc(boardQuery)+'”':''].filter(Boolean).join(' · ')+'</b>'+orient7()+''+btn('unfilter','Show all moves '+ic('x',15),'textlink')+'</div>':'')+((affected.length||teams)&&seat.dispatch?'<div class="notice flex spread">'+[affected.length?plural(affected.length,'unsaved change'):'',teams?plural(teams,'crew draft'):''].filter(Boolean).join(' · ')+btn('drafts','Review changes','outline compact')+'</div>':'')
 }
 function openDrafts(){
- const list=jobs.filter(m=>local(m)&&m.unsaved)
- open('Unsaved changes',list.map(m=>btn('retry:'+m.id,'<span class="grow"><b>'+who(m)+'</b><small>'+esc(m.unsaved.problem)+'</small></span>'+ic('chevron-right'),'workrow')).join(''),btn('discardAll','Discard these changes','outline'),branch)
+ const list=jobs.filter(m=>local(m)&&m.unsaved),teams=jobs.filter(m=>local(m)&&m.teamDraft&&canTime(m))
+ open('Waiting changes',list.map(m=>btn('retry:'+m.id,'<span class="grow"><b>'+who(m)+'</b><small>'+esc(m.unsaved.problem)+'</small></span>'+ic('chevron-right'),'workrow')).join('')+teams.map(m=>btn('resumeTeam:'+m.id,'<span class="grow"><b>'+who(m)+'</b><small>'+esc(teamLine(m))+'</small></span>'+ic('chevron-right'),'workrow')).join(''),list.length?btn('discardAll','Discard unsaved changes','outline'):btn('close','Done','outline'),branch)
 }
 const priority6=m=>m.unsaved?0:opsLate(m)?1:need(m)==='ops'?4:2
 const truckTitle=m=>requiredTrucks(m)===0?'On-site':trucksOf(m).map(t=>res('truck',t)).join(' + ')||'No truck'
@@ -10893,7 +11057,7 @@ function detail(m){
  select(m)
  const locked=!seat.dispatch||disabled()
  const changed=history6.findLast(x=>x.id===m.id)
- const undo=changed&&canTime(m)&&!m.unsaved?btn('undo:'+m.id,'Undo','textlink','Undo '+changed.label):''
+ const undo=changed&&canTime(m)&&!m.unsaved&&!receipt.startsWith('Crew draft')?btn('undo:'+m.id,'Undo','textlink','Undo '+changed.label):''
  const status=m.unsaved?'<div class="notice flex spread"><span class="grow">'+esc(m.unsaved.problem)+'</span>'+btn('retry:'+m.id,'Review','outline compact')+'</div>':receipt||undo?'<div class="success" role="status">'+ic('check',18)+'<span class="grow">'+esc(receipt||'Last change saved.')+'</span>'+undo+'</div>':''
  const why=[aFinish(m),mismatch(m)].filter(Boolean).join(' · ')
  const label=m.closed?'Closed':m.delivered?'Delivered':m.road?stepLabel(m):shortNeed(m)||'Assigned'
@@ -10903,10 +11067,10 @@ function detail(m){
  <div class="fact flex">${ic('shield-check',18)}<div class="grow"><small>Compliance</small><b>${clearance(m)}</b>${planOnly(m)?'<small>'+ccMessage(m)+'</small>':''}</div>${btn('review:'+m.id,reviewAllowed(m)&&held(m)?'Review':'View','outline compact','View compliance review for '+who(m))}</div>
  </div>
  ${held(m)?'<div class="notice">Plan the crew and trucks now. Booking and crew texts wait for clearance.</div>':''}
- ${fleetSummary(m)}${m.tripFailed?'<div class="notice">Booking saved. The trip needs another update.</div>':''}${opsSummary(m)}${moneyPane(m)}
+ ${m.teamDraft&&fleetEditable(m,'crew')?'<div class="notice flex spread teamWait"><span class="grow">'+esc(teamLine(m))+'<small>'+esc(staysBooked(m).replace(' until then',''))+'</small></span>'+btn('resumeTeam:'+m.id,'Continue','outline compact')+'</div>':''}${fleetSummary(m)}${m.tripFailed?'<div class="notice">Booking saved. The trip needs another update.</div>':''}${opsSummary(m)}${moneyPane(m)}
  ${state.nav==='move'&&guest?'':btn('recordView:'+m.id,(seat===seats[0]?'Open in The PIPE':'Open move record')+' · '+m.reference+ic('chevron-right',15),'workrow spread')}
  ${m.synth?'':btn('share:'+m.id,'Link to this move'+ic('chevron-right',14),'textlink')}`
- const task=need(m)
+ const task=nextPick(m)
  const next=!guest&&!locked&&m.day!==null&&!m.delivered&&!m.road&&m.day>=0?issues(m.day).find(j=>j.id!==m.id):null
  const primary=locked||m.closed?'':task?btn((['crew','truck'].includes(task)?'pick:'+m.id+':'+task:'work:'+m.id),(opsLate(m)?'Check departure':taskLabel(m))+ic('arrow-right'),'primary'):m.road?btn('ops:progress:'+m.id,'Continue move day'+ic('arrow-right'),'primary'):next?btn('work:'+next.id,'Next · '+who(next)+ic('arrow-right'),'primary'):m.day===0?btn('ops:progress:'+m.id,'Open move day','primary'):''
  open(who(m),body,primary+btn('close',tab==='Calendar'&&!guest?'Back to calendar':'Done',primary?'textlink':'outline'),dayRange(m)+' · '+label)
@@ -10920,6 +11084,10 @@ function special6(c,v,k,i,m){
  }
  case 'recordView':if(seat!==seats[0]){fullMove6(m);break}state.fromDispatch=state.nav==='dispatch';close();openMoveFile(m.id,m.delivered?'billing':m.road?'moveday':'dispatch');toTop();break
  case 'timing':timing(m);break
+ case 'keepTeam':keepTeam(m);break
+ case 'resumeTeam':startPeople(m,m.crew);break
+ case 'dropTeam':if(fleetEditable(m,'crew'))dropTeam(m);break
+ case 'dropTeamNow':if(fleetEditable(m,'crew'))dropTeam(m,true);break
  case 'saveTime':{const patch=panel.timeUpdate();if(patch)savePlan(m,patch,'Service dates and hours saved.');break}
  case 'align':alignHours(m);break
  case 'suggest':panel.suggest();break
@@ -10928,13 +11096,24 @@ function special6(c,v,k,i,m){
  case 'recover':{
   if(!m.unsaved||disabled()||!seat.dispatch)break
   const f=m.unsaved
-  if(f.unclear){f.unclear=false;f.problem='Checked the booking. The previous plan is still in place.';reviewDraft(m)}
-  else savePlan(m,f.patch,f.text)
+  if(f.unclear){
+   f.unclear=false
+   /* Look at the record before repeating anything: it may already hold this change, or a newer one. */
+   if(Object.keys(f.patch).every(k=>JSON.stringify(f.patch[k])===JSON.stringify(m[k]))){m.unsaved=null;render();receipt='Checked the booking. This change is already saved.';return detail(m),true}
+   f.problem='Checked the booking. The previous plan is still in place.'
+   if(f.base===undefined||f.base===planMark(m))return reviewDraft(m),true
+  }
+  if(f.base!==undefined&&f.base!==planMark(m)){
+   f.base=planMark(m);f.newer=true
+   f.problem='This booking changed after your edit. It now has '+res('crew',m.crew).replace(/^No /,'no ')+' and '+(trucksOf(m).length?truckTitle(m):'no truck')+', '+dayRange(m)+', '+span(m)+'.'
+   render();return reviewDraft(m),true
+  }
+  savePlan(m,f.patch,f.text,f.opts||{})
   break
  }
  case 'discard':case 'discardAll':{
   if(!seat.dispatch||disabled())break
-  for(const j of jobs.filter(j=>local(j)&&j.unsaved&&(!m||m===j))){j.unsaved=null;if(j.awaitBooking){j.awaitBooking=false;Object.assign(j,j.beforeHold||{crew:null,truck:null,extras:[],driverNames:null});j.notified='';j.beforeHold=null;history6=history6.filter(o=>o.id!==j.id)}}
+  for(const j of jobs.filter(j=>local(j)&&j.unsaved&&(!m||m===j))){const newer=j.unsaved.newer;j.unsaved=null;if(j.awaitBooking&&!newer){const was={...j};j.awaitBooking=false;Object.assign(j,j.beforeHold||{crew:null,truck:null,extras:[],driverNames:null});if(!textBack(j,j.beforeTexts))opsRebook(j,was);j.notified='';j.beforeHold=null;history6=history6.filter(o=>o.id!==j.id)}}
   opsRebuildTrips();render();if(m){receipt='Change discarded.';detail(m)}else close()
   break
  }
@@ -10985,11 +11164,25 @@ function special6(c,v,k,i,m){
 document.addEventListener('input',e=>{if(e.target.id==='density6'){density=+e.target.value;app.dataset.density=density}})
 document.addEventListener('change',e=>{if(e.target.id==='density6'){render();$('#density6')?.focus({preventScroll:true})}})
 function preview6(e){
- const target=e.target.closest('[data-weekday],.hours[data-lane],.vtrack[data-lane]')
+ const target=e.target.closest('[data-near],[data-weekday],.hours[data-lane],.vtrack[data-lane],[data-release]')
  if(!target||!movingCard)return null
  const {m,source,from,ratio}=movingCard
  const patch={}
+ /* A nearby day changes the date only. Hours, length, crew and trucks all stay. */
+ if(target.dataset.near!=null){
+  patch.day=m.day+(+target.dataset.near-from);patch.lastDay=patch.day+spanDays(m)-1
+  const p={...m,...patch}
+  return {target,patch,near:true,text:'Moved to '+dayShort(patch.day)+'. Hours and assignment kept.',problem:planIssue(p),label:['Move to '+dayRange(p),span(p)+' '+zoneOf(p),m.crew===null?'':res('crew',m.crew),trucksOf(m).length?truckTitle(m):''].filter(Boolean).join(' · ')}
+ }
  const idx=target.dataset.lane
+ /* Out of its row and into the empty one: Trucks lets go of everything, Crews lets go of the crew alone. */
+ if(idx==='null'&&source!==null&&canRelease(m)){
+  if(lane==='crew')Object.assign(patch,{crew:null,driverNames:null});else Object.assign(patch,{crew:null,driverNames:null,truck:null,extras:[]})
+  if(target.dataset.weekday!=null&&+target.dataset.weekday!==from){patch.day=m.day+(+target.dataset.weekday-from);patch.lastDay=patch.day+spanDays(m)-1}
+  const to=patch.day===undefined?'':' · '+dayShort(patch.day)
+  return {target,patch,text:lane==='crew'?res('crew',m.crew)+' released.'+(trucksOf(m).length?' '+truckTitle(m)+' stays.':''):'Crew, trucks and booked hours released.',problem:planIssue({...m,...patch}),label:(lane==='crew'?'Drop to release '+res('crew',m.crew)+(trucksOf(m).length?' · '+truckTitle(m)+' stays':''):'Drop to release crew, trucks and booked hours')+to}
+ }
+ if(target.dataset.release!=null)return null
  if(idx==='-1'&&requiredTrucks(m))return {problem:'This move needs a truck.'}
  if(idx!=null&&idx!=='null'&&idx!=='-1'&&Number(idx)!==source){
   const i=+idx
@@ -11050,7 +11243,9 @@ document.addEventListener('drop',e=>{
  const out=preview6(e),m=movingCard.m
  e.preventDefault();endDrag6()
  if(!out||out.problem)return
- if(Object.keys(out.patch).some(k=>JSON.stringify(out.patch[k])!==JSON.stringify(m[k])))savePlan(m,out.patch,'Calendar updated.')
+ if(!Object.keys(out.patch).some(k=>JSON.stringify(out.patch[k])!==JSON.stringify(m[k])))return
+ if(m.teamDraft&&out.patch.truck!=null&&!trucksOf(m).length)return bookDraft(m,[out.patch.truck,...out.patch.extras],out.patch)
+ savePlan(m,out.patch,out.text||'Calendar updated.',{stay:out.near})
 })
 document.addEventListener('dragend',endDrag6)
 let failTrip6=false
@@ -11122,8 +11317,8 @@ function compact7(ms){
  return rest||trips?'<div class="row7">'+rest+trips+'</div>':''
 }
 function layout7(){
- const options=view==='Day'?['List','Horizontal','Vertical','Grid']:['Horizontal','Vertical','Grid']
- const hint={List:'Moves in start-time order',Horizontal:'One row per truck or crew',Vertical:view==='Day'?'One column per truck or crew':'One column per day',Grid:'Compare moves by column'}
+ const options=['List','Horizontal','Vertical','Grid']
+ const hint={List:view==='Day'?'Moves in start-time order':'One line per day',Horizontal:'One row per truck or crew',Vertical:view==='Day'?'One column per truck or crew':'One column per day',Grid:'Compare moves by column'}
  open('Calendar layout','<div class="choices">'+options.map(v=>btn('format:'+v,'<span class="grow"><b>'+v+'</b><small>'+hint[v]+'</small></span>'+(v===layoutName()?ic('check'):''),'choice '+(v===layoutName()?'chosen':''),'','aria-pressed="'+(v===layoutName())+'"')).join('')+'</div>',btn('close','Done','outline'),view+' · '+branch)
 }
 function orient7(m){
