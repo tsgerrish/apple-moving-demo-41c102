@@ -3216,6 +3216,13 @@ textarea.field-input{height:auto;padding:9px 11px;resize:vertical}
 .branch-combo-input:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 @media (max-width:640px){.topbar-left{min-width:0;flex:1}.topbar-crumb{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.topbar-right{flex:none}.topbar-right button{white-space:nowrap}}
 .tip-phone{display:none}.workspace-scroll.phone-mode .tip-phone{display:inline}.workspace-scroll.phone-mode .tip-wide{display:none}
+@media (max-width:899px){#btn-tablet{display:none}}
+html.tablet-mode{background:var(--muted);height:100%;overflow:hidden}
+html.tablet-mode body{position:relative;box-sizing:content-box;width:820px;height:min(1180px,calc(100vh - 48px));margin:12px auto;border:12px solid #1d1c19;border-radius:28px;overflow:hidden;transform:translateZ(0)}
+html.tablet-mode .app-shell{width:820px;height:100%}
+html.tablet-mode :is(.main-col,.sidebar,.drawer-panel){height:100%;min-height:0}
+html.tablet-mode #btn-tablet{display:inline-block}
+@media (max-width:1000px){.topbar-left{min-width:0;flex:1}.topbar-crumb{min-width:0;overflow:hidden;text-overflow:ellipsis}.topbar-right{flex:none}}
 </style>
 <!-- Icons: Lucide, ISC License, Copyright (c) Lucide Contributors. Portions from Feather, MIT License, Copyright (c) Cole Bemis. https://lucide.dev/license -->
 </head>
@@ -3313,7 +3320,8 @@ textarea.field-input{height:auto;padding:9px 11px;resize:vertical}
       </div>
       <div class="topbar-right">
         <span class="tag" title="Branches, addresses and USDOT numbers are real. Trucks per branch, customers, crews and dollar figures are made up.">Sample data</span>
-        <button class="util-btn" id="btn-device" title="Preview desktop vs phone layout">Phone view</button>
+        <button class="util-btn" id="btn-tablet" type="button" title="Preview the tablet layout">Tablet view</button>
+        <button class="util-btn" id="btn-device" type="button" title="Preview the phone layout">Phone view</button>
         <button class="util-btn" id="btn-theme" title="Switch light and dark theme">Dark mode</button>
       </div>
     </header>
@@ -7959,6 +7967,39 @@ document.getElementById("btn-menu").addEventListener("click", e => { e.stopPropa
 document.addEventListener("click", e => { if (document.body.classList.contains("menu-open") && !e.target.closest("#btn-menu") && (!e.target.closest(".sidebar") || e.target.closest(".nav-item"))) pageMenu(false); }, true);
 document.addEventListener("keydown", e => { if (e.key === "Escape") pageMenu(false); });
 
+/* Tablet view. Width rules answer as if the screen were 820 wide, so it looks the way a real tablet does. */
+const TABLET_W = 820;
+let widthRules = null;
+function tabletRules(on) {
+  if (!widthRules) {
+    widthRules = [];
+    const walk = list => [...list].forEach(r => {
+      if (r.media && /(min|max)-width/.test(r.media.mediaText)) widthRules.push({ r, was: r.media.mediaText });
+      if (r.cssRules) walk(r.cssRules);
+    });
+    [...document.styleSheets].forEach(s => { try { walk(s.cssRules); } catch { /* the font sheet cannot be read */ } });
+  }
+  widthRules.forEach(({ r, was }) => {
+    const fits = [...was.matchAll(/(min|max)-width:\s*([\d.]+)px/g)].every(m => m[1] === "max" ? TABLET_W <= +m[2] : TABLET_W >= +m[2]);
+    r.media.mediaText = on ? (fits ? "all" : "not all") : was;
+  });
+}
+function tabletView(on) {
+  if (!!state.tabletMode === on) return;
+  state.tabletMode = on;
+  tabletRules(on);
+  document.documentElement.classList.toggle("tablet-mode", on);
+  const b = document.getElementById("btn-tablet");
+  b.textContent = on ? "Desktop view" : "Tablet view";
+  b.classList.toggle("active", on);
+}
+document.getElementById("btn-tablet").addEventListener("click", () => {
+  if (state.phoneMode) document.getElementById("btn-device").click();
+  tabletView(!state.tabletMode);
+  render();
+});
+window.addEventListener("resize", () => { if (state.tabletMode && window.innerWidth < 900) { tabletView(false); render(); } });
+
 document.getElementById("btn-theme").addEventListener("click", (e) => {
   state.theme = state.theme === "light" ? "dark" : "light";
   document.documentElement.setAttribute("data-theme", state.theme);
@@ -7967,6 +8008,7 @@ document.getElementById("btn-theme").addEventListener("click", (e) => {
 });
 
 document.getElementById("btn-device").addEventListener("click", (e) => {
+  tabletView(false);
   state.phoneMode = !state.phoneMode;
   document.getElementById("workspace-scroll").classList.toggle("phone-mode", state.phoneMode);
   e.target.textContent = state.phoneMode ? "Desktop view" : "Phone view";
@@ -8584,7 +8626,7 @@ function hideBranches(focus=false){
 function branchMenu(){
  if($('#locationList'))return hideBranches(true)
  const trigger=$('.branchbutton'),r=trigger.getBoundingClientRect()
- const menu=document.createElement('section'),box=app.getBoundingClientRect(),edge=isPhone()?document.getElementById('workspace-root').getBoundingClientRect().bottom:innerHeight
+ const menu=document.createElement('section'),box=app.getBoundingClientRect(),edge=isPhone()?document.getElementById('workspace-root').getBoundingClientRect().bottom:state.tabletMode?document.body.getBoundingClientRect().bottom:innerHeight
  menu.id='locationList';menu.setAttribute('role','dialog');menu.setAttribute('aria-label','Branches')
  menu.style.top=(r.bottom-box.top+6)+'px'
  menu.style.right=Math.max(isPhone()?8:0,Math.min(box.width-348,box.right-r.right))+'px'
